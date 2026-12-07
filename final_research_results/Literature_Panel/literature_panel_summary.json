@@ -1,0 +1,38 @@
+{
+  "input_file_sha256": "4c5835b74ab20f355ec378f6ed089a0b6bfaf84878e94610301d9b479cfc9451",
+  "n_panel_rows": 92,
+  "n_exact_coordinate_rows": 5,
+  "n_rows_passing_20pct_detection_all_samples": 9,
+  "paired_bootstrap_auc_difference_CI95_seed0": {
+    "Lit_LR_L2 minus LR_ElasticNet_all": [
+      -0.231,
+      0.033
+    ],
+    "Lit_LR_L2 minus LR_L2_all": [
+      -0.201,
+      0.069
+    ],
+    "Lit_LR_L2 minus Covariates_only_LR": [
+      -0.092,
+      0.222
+    ],
+    "Lit_LR_L2 minus Dummy_majority": [
+      0.001,
+      0.251
+    ]
+  },
+  "permutation_primary": {
+    "observed_auc_seed0": 0.6308139534883721,
+    "n_permutations": 200,
+    "p_value": 0.024875621890547265,
+    "null_mean": 0.49465697674418607,
+    "null_95th": 0.6065406976744186
+  },
+  "random_panels": {
+    "panel_size": 9,
+    "n": 200,
+    "mean_auc": 0.5502732558139535,
+    "q95": 0.6780232558139535,
+    "fraction_random_ge_literature": 0.155
+  }
+}

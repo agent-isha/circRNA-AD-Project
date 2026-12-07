@@ -1,0 +1,56 @@
+{
+  "tested_circRNAs": 143,
+  "samples_primary": 83,
+  "model_formula_primary": "~ Diagnosis + Age + Sex + log2PMI + RIN + Batch (limma-voom, lib.size = total mapped reads)",
+  "hits": {
+    "P": {
+      "FDR<0.05": 0,
+      "FDR<0.10": 0,
+      "nominal_p<0.05": 11
+    },
+    "S1": {
+      "FDR<0.05": 1,
+      "FDR<0.10": 3,
+      "nominal_p<0.05": 12
+    },
+    "S2": {
+      "FDR<0.05": 0,
+      "FDR<0.10": 0,
+      "nominal_p<0.05": 11
+    },
+    "S3": {
+      "FDR<0.05": 0,
+      "FDR<0.10": 0,
+      "nominal_p<0.05": 10
+    }
+  },
+  "expected_nominal_p<0.05_under_null": 7.2,
+  "mann_whitney_baseline": {
+    "FDR<0.05": 0,
+    "nominal_p<0.05": 16,
+    "overlap_with_primary_nominal": 6
+  },
+  "share_logFC_negative": {
+    "P": 0.65,
+    "S1": 0.573,
+    "S2": 0.615,
+    "S3": 0.608
+  },
+  "median_logFC": {
+    "P": -0.182,
+    "S1": -0.076,
+    "S2": -0.125,
+    "S3": -0.142
+  },
+  "spearman_logFC_P_vs": {
+    "S1": 0.968,
+    "S2": 0.971,
+    "S3": 0.93
+  },
+  "primary_nominal_hits_same_direction_all_models": 11,
+  "primary_nominal_hits_p<0.05_in_all_models": 8,
+  "median_95CI_width_log2FC_primary": 1.645,
+  "S1_FDR<0.05": [
+    "chr17_65941524_65972074"
+  ]
+}

@@ -1,0 +1,2 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+liftover,hg19 -> hg38 via UCSC chain; U1 exact rule + P1 (span changed but both ends on hg38 exon boundaries),GSE218203_circRNA_annotations.csv,GSE218203_circRNA_hg38_liftover.csv,,,13401,13360,hg38_ID: 13111 by U1 + 249 by P1; 2 span_changed off exons and 39 failed get no hg38_ID (kept in table with reason); expression matrices unchanged,07_liftover_hg38

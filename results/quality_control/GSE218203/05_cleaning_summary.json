@@ -1,0 +1,34 @@
+{
+  "original_shape": [
+    13401,
+    197
+  ],
+  "cleaned_shape": [
+    8381,
+    83
+  ],
+  "features_removed_all_zero_in_TCPY": 5020,
+  "log2_definition": "log2((count + 0.5) / (total_mapped_reads + 1) * 1e6); counts recovered exactly from RPM",
+  "log2_floor_for_zero_range": [
+    -7.8,
+    -6.438
+  ],
+  "log2_value_range": [
+    -7.8,
+    5.598
+  ],
+  "max_abs_diff_log2_vs_log2(RPM+0.5e6/mapped)": 3.328123732160293e-08,
+  "candidate_analysis_filters_NOT_applied": {
+    ">=1 read in >=10% of samples": 608,
+    ">=1 read in >=25% of samples": 169,
+    ">=1 read in >=50% of samples": 38,
+    ">=2 reads in >=10% of samples": 470,
+    "filterByExpr-like (CPM>=0.160 in >=31 samples; lib=total mapped)": 12,
+    ">=1 read in >= 10 samples of EACH group (25% of smaller group)": 143
+  },
+  "missing_values": {
+    "original": 0,
+    "cleaned": 0,
+    "log2": 0
+  }
+}

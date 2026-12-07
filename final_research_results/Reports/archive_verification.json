@@ -1,0 +1,20 @@
+{
+  "biomarker_discovery_results.zip": {
+    "files": 42,
+    "bytes": 2039693,
+    "crc_ok": true,
+    "complete": true
+  },
+  "machine_learning_results.zip": {
+    "files": 47,
+    "bytes": 1631231,
+    "crc_ok": true,
+    "complete": true
+  },
+  "complete_research_results.zip": {
+    "files": 106,
+    "bytes": 3700032,
+    "crc_ok": true,
+    "complete": true
+  }
+}

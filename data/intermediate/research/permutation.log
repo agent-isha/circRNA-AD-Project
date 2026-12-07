@@ -1,0 +1,14 @@
+25/200 (147s)
+50/200 (309s)
+75/200 (479s)
+100/200 (659s)
+125/200 (833s)
+150/200 (1004s)
+175/200 (1172s)
+200/200 (1351s)
+{'config': 'LR_ElasticNet_all', 'observed_auc_seed0': 0.7261627906976744, 'n_permutations': 200, 'p_value': np.float64(0.004975124378109453), 'null_mean': 0.492218023255814, 'null_95th': 0.6145639534883721, 'procedure': 'labels shuffled; full nested CV (detection filter, scaling, selection, tuning) rerun per permutation'}
+25/100 (97s)
+50/100 (191s)
+75/100 (289s)
+100/100 (386s)
+{'config': 'LR_L2_all [PRIMARY]', 'observed_auc_seed0': 0.6912790697674419, 'n_permutations': 100, 'p_value': np.float64(0.009900990099009901), 'null_mean': 0.49472674418604645, 'null_95th': 0.6444186046511627, 'procedure': 'labels shuffled; full nested CV (detection filter, scaling, selection, tuning) rerun per permutation'}

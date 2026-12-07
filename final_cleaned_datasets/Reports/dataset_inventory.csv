@@ -1,0 +1,24 @@
+dataset,role,path,bytes,opens,sha256,checksum_vs_recorded
+GSE339279,raw (read-only),data/raw/GSE339279/GSE339279_polyAminus_circrnaFPB_128samples.csv.gz,1713766,5433 rows x 129 columns,9ffae503a0ad23651e076aeeeb3bbe55bbe8c8b6214fa56cfc15a427818c1311,no record
+GSE339279,raw (read-only),data/raw/GSE339279/GSE339279_polyAplus_linearTPM_142samples.csv.gz,8715055,62703 rows x 143 columns,baaba2d48642dbe04aa4d53bb1578179f224a4a8623d2cf569fedab1886909cb,no record
+GSE339279,raw (read-only),data/raw/GSE339279/GSE339279_series_matrix.txt,1622358,"text, 84 lines",40413d5a639afef92e4236f4206beefeb3e58e0cbcd3232d2bf3ea2bdc4e08f7,match
+GSE339279,raw (read-only),data/raw/GSE339279/GSE339279_totalRiboM_circrnaFPB_128samples.csv,6576086,5296 rows x 129 columns,91dc0ffe0f9f38bfe3e50c04bb8f432d539f7ea7e0dd5ac69c9c5cab6e7eb923,match
+GSE339279,raw (read-only),data/raw/GSE339279/GSE339279_totalRiboM_linearTPM_142samples.csv.gz,8969132,62703 rows x 143 columns,b0ae62747fa231dbeba8578f93f65f7e9a265a38c480ef10bca07b1a3198c036,no record
+GSE339279,raw (read-only),data/raw/GSE339279/MANIFEST.md,1522,"text, 22 lines",962c02bd1e88bed7b72698616161f51b2bd6f2b963036cc111b803c64b99243e,no record
+GSE218203,raw (read-only),data/raw/GSE218203/41467_2023_40348_MOESM4_ESM.xlsx,3181718,"xlsx, 9 sheets",82afcffd64f743e98cb37d0820667978520c304d1f920e5409757b553d781809,match
+GSE218203,raw (read-only),data/raw/GSE218203/GSE218203_Merge_circexplorer_BC197.filtered.enriched.normRPM.tab.gz,685955,13401 rows x 197 columns,542392d9590397a09e78b8ad7cf47b7c9eea96b73d85afca3ac81e97ccdc61dc,match
+GSE218203,raw (read-only),data/raw/GSE218203/GSE218203_series_matrix.txt.gz,12959,"gzip text, 74 lines",db7e04a0a0e784baf745a9589fe9a74cdebfc8084ec404a17d3a00c649732387,match
+GSE218203,raw (read-only),data/raw/GSE218203/MANIFEST.md,1734,"text, 18 lines",a77698e8a2a6058501faf970f40648ad56fc3f83fcdfd53b7d42e63c211b0460,no record
+GSE339279,metadata,data/metadata/GSE339279_labels_corrected_142_total_RNA.csv,18074,142 rows x 18 columns,7230a07a09d5af30a9867c03bb3c58367c3e90bf30d273baa315e65ff65e4c94,no record
+GSE339279,metadata,data/metadata/GSE339279_metadata_parsed_all_426_libraries.csv,1571890,426 rows x 46 columns,54bba85924d096c44079e08923851a9357787a6aef0c4794ae7485c3a76d7864,no record
+GSE339279,metadata,data/metadata/GSE339279_sra/biosample_total_RNA_142.csv,21678,142 rows x 14 columns,f960d477fcb2b823cefb1a6206dd06b6091367f695cf54044973a1cddb7f66dc,no record
+GSE339279,metadata,data/metadata/GSE339279_sra/biosample_total_RNA_142.xml,291647,"text, 2 lines",c1e80db67adfa32a52b39afb8245843382ef14eaad4a4872655290c03bbd0952,no record
+GSE339279,metadata,data/metadata/GSE339279_sra/ena_read_runs_PRJNA1498080.tsv,164745,426 rows x 13 columns,58df30f2ce41c6fcd6455db4c67817627146c3919f2cc706ca49c359b1bd683c,no record
+shared,metadata,data/metadata/sample_metadata_clean_123.csv,15894,123 rows x 17 columns,b0860e6b8b85a84b5a826a3fe6a3426a60e6e9b61c1800b3ce7969bc9791be96,no record
+shared,metadata,data/metadata/sample_metadata_corrected_circ128.csv,16277,128 rows x 18 columns,6709dabacca15ae097ac8b2e7ee51bcc78312e1a5a7b295d90f563b717b5940d,no record
+shared,annotation,data/annotation/Homo_sapiens.GRCh38.108.gtf.gz,54107597,"gzip text, 3409311 lines",1ae26267acf522d8d9a94736e2c00b5ff1008d43623fc73644092016ae0c57e8,no record
+shared,annotation,data/annotation/circRNA_annotation_5296.csv,979272,5296 rows x 18 columns,d9b8fd4a59bfea5022e671879970eee445bf0958bbca1db26f11e7cdb2d65e3f,no record
+shared,annotation,data/annotation/hg19/ncbiRefSeq.txt.gz,4607905,"gzip text, 99517 lines",25d7be987073d8ecadb042da87837bfc469e432ec044353a5f28c8e9fa893238,no record
+shared,annotation,data/annotation/liftover/hg19ToHg38.over.chain.gz,227698,"gzip text, 56506 lines",5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d,no record
+shared,annotation,data/annotation/ncbiRefSeq.txt.gz,7331668,"gzip text, 197654 lines",7d87cce75dbc8276f7f8f199d6851e831a2d7060895145cfcef3ca333eb1e611,no record
+GSE339279,annotation,data/annotation/sex_markers/ (15 gene sequences),1394972,15 text files,,no record

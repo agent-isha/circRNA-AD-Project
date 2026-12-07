@@ -1,0 +1,48 @@
+{
+  "matrix_columns": 197,
+  "in_S1": 197,
+  "in_GEO": 197,
+  "donor_id_S1_vs_GEO_mismatch": 0,
+  "cell_type_S1_vs_GEO_mismatch": 0,
+  "diagnosis_S1_vs_GEO_mismatch": 0,
+  "diagnosis_S1_vs_column_name_mismatch": 0,
+  "batch_S1_vs_GEO_mismatch": 0,
+  "donors_with_conflicting_diagnosis": 0,
+  "TCPY_samples": 83,
+  "included": 83,
+  "included_by_diagnosis": {
+    "AD": 43,
+    "HC": 40
+  },
+  "included_unique_donors": 83,
+  "included_replicate_values": {
+    "rep1": 83
+  },
+  "included_donors_with_other_cell_types": 11,
+  "included_donors_with_other_cell_types_by_dx": {
+    "HC": 11
+  },
+  "missing_covariates_in_included": {
+    "Donor_ID": 0,
+    "Cell_Type": 0,
+    "Diagnosis": 0,
+    "Age": 0,
+    "Sex": 0,
+    "PMI_hours": 0,
+    "RIN": 0,
+    "Braak_Stage": 0,
+    "Batch": 0
+  },
+  "excluded_by_reason": {
+    "not TCPY: cell type SNDA is not part of the AD-vs-HC comparison": 104,
+    "not TCPY: cell type PBMC is not part of the AD-vs-HC comparison": 4,
+    "not TCPY: cell type FB is not part of the AD-vs-HC comparison": 3,
+    "not TCPY: cell type MCPY is not part of the AD-vs-HC comparison": 3
+  },
+  "all_197_unique_donors": 186,
+  "all_197_missing": {
+    "PMI_hours": 7,
+    "Braak_Stage": 20,
+    "Lewy_Body_Stage_ULBSS": 87
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "GSE218203": {
+    "samples": 83,
+    "AD": 43,
+    "HC_or_Control": 40,
+    "circRNA_features": 8381,
+    "orientation": "rows = samples, columns = circRNAs",
+    "problems": [],
+    "sha256_expr": "c83f1cfd49df57c70d15dcb376f1d97dc2f3263f1b590d2fcb1a44d17c4c36fd",
+    "sha256_meta": "5c8245ca9a586c670c9059b6b79f1bed13220eb5cef1aabfc1c56d17cbebcc5f",
+    "target_mapping": {
+      "AD": 1,
+      "HC": 0,
+      "counts": {
+        "1": 43,
+        "0": 40
+      }
+    },
+    "one_sample_per_donor": true
+  },
+  "GSE339279_A": {
+    "samples": 123,
+    "AD": 109,
+    "HC_or_Control": 14,
+    "circRNA_features": 5233,
+    "orientation": "rows = samples, columns = circRNAs",
+    "problems": [],
+    "sha256_expr": "8a82c6b08aec453b591f268f551c75a2f1311f73084d9c724c5f9f9e8a66658f",
+    "sha256_meta": "775a997920c6eed23d4869df05121a014af65ccd6c5082d1fea7f21b7d8cd20e",
+    "one_sample_per_donor": true
+  },
+  "GSE339279_B": {
+    "samples": 112,
+    "AD": 101,
+    "HC_or_Control": 11,
+    "circRNA_features": 5233,
+    "orientation": "rows = samples, columns = circRNAs",
+    "problems": [],
+    "sha256_expr": "d94b18eabecdc21e5fde05c5b78e7dc4bd7117aab6fff4dd59fdb4edaeec7f82",
+    "sha256_meta": "ae6406933df8118594b16ee34332d0d7a9c8da932d15015e237a6f8370e434b8",
+    "one_sample_per_donor": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "rule": "(stated before results were inspected):\n  1. Eligible: circRNA-containing configurations.\n  2. Take the highest mean ROC-AUC; every eligible configuration within 0.02 of it is \"tied\".\n  3. Among tied configurations prefer the simplest (linear < SVM-RBF < tree ensembles; then fewer\n     features), then the higher selection stability.\n  4. The choice is labelled \"better than baseline\" only if the paired bootstrap 95% CI of\n     (AUC - covariate-only AUC) excludes 0. Choosing among many configurations with the same\n     outer folds makes the winner's estimate optimistic; this is reported.",
+  "best_mean_auc": 0.7186046511627906,
+  "tied_within_0.02": [
+    "LR_ElasticNet_all",
+    "LR_L2_all [PRIMARY]",
+    "RandomForest_all",
+    "GradientBoosting_all"
+  ],
+  "selected": "LR_ElasticNet_all",
+  "selected_metrics": {
+    "group": "A: circRNA only",
+    "ROC_AUC_mean": 0.7186046511627906,
+    "ROC_AUC_sd_seeds": 0.02259826208875641,
+    "Balanced_accuracy_mean": 0.6382558139534884,
+    "Balanced_accuracy_sd_seeds": 0.034892731394438214,
+    "Accuracy_mean": 0.63855421686747,
+    "Accuracy_sd_seeds": 0.03491898011129983,
+    "Precision_mean": 0.6536579171283374,
+    "Precision_sd_seeds": 0.03609701245260598,
+    "Recall_mean": 0.6465116279069768,
+    "Recall_sd_seeds": 0.061353050968711256,
+    "Sensitivity_mean": 0.6465116279069768,
+    "Sensitivity_sd_seeds": 0.061353050968711256,
+    "Specificity_mean": 0.6299999999999999,
+    "Specificity_sd_seeds": 0.06204836822995427,
+    "F1_mean": 0.6485233976197832,
+    "F1_sd_seeds": 0.04043254902093442,
+    "PR_AUC_mean": 0.7473334385987446,
+    "PR_AUC_sd_seeds": 0.0200398216307327,
+    "fold_AUC_sd_seed0": 0.03925915006972937,
+    "ROC_AUC_CI95": [
+      0.618,
+      0.834
+    ],
+    "Balanced_accuracy_CI95": [
+      0.553,
+      0.759
+    ],
+    "TP_seed0": 31,
+    "TN_seed0": 24,
+    "FP_seed0": 16,
+    "FN_seed0": 12,
+    "median_n_features": 123,
+    "selection_stability_jaccard": 0.3896518225922009,
+    "complexity": 1,
+    "AUC_minus_covariates_CI95": [
+      0.003,
+      0.302
+    ],
+    "AUC_minus_dummy_CI95": [
+      0.116,
+      0.324
+    ],
+    "beats_covariate_baseline": true,
+    "selected_model": true
+  },
+  "primary_prespecified": "LR_L2_all [PRIMARY]",
+  "primary_metrics": {
+    "group": "A: circRNA only",
+    "ROC_AUC_mean": 0.6987209302325582,
+    "ROC_AUC_sd_seeds": 0.032492458666590736,
+    "Balanced_accuracy_mean": 0.6361627906976743,
+    "Balanced_accuracy_sd_seeds": 0.023259883364887914,
+    "Accuracy_mean": 0.6385542168674699,
+    "Accuracy_sd_seeds": 0.022859838507241288,
+    "Precision_mean": 0.6388638958343161,
+    "Precision_sd_seeds": 0.02753359107938109,
+    "Recall_mean": 0.702325581395349,
+    "Recall_sd_seeds": 0.057719412306934184,
+    "Sensitivity_mean": 0.702325581395349,
+    "Sensitivity_sd_seeds": 0.057719412306934184,
+    "Specificity_mean": 0.5700000000000001,
+    "Specificity_sd_seeds": 0.0678232998312527,
+    "F1_mean": 0.6673578856830088,
+    "F1_sd_seeds": 0.025867957225519045,
+    "PR_AUC_mean": 0.7144527570593481,
+    "PR_AUC_sd_seeds": 0.03293499452361958,
+    "fold_AUC_sd_seed0": 0.08916244797912197,
+    "ROC_AUC_CI95": [
+      0.581,
+      0.799
+    ],
+    "Balanced_accuracy_CI95": [
+      0.567,
+      0.76
+    ],
+    "TP_seed0": 28,
+    "TN_seed0": 27,
+    "FP_seed0": 13,
+    "FN_seed0": 15,
+    "median_n_features": 247,
+    "selection_stability_jaccard": 0.8274065135251867,
+    "complexity": 1,
+    "AUC_minus_covariates_CI95": [
+      -0.015,
+      0.257
+    ],
+    "AUC_minus_dummy_CI95": [
+      0.071,
+      0.299
+    ],
+    "beats_covariate_baseline": false,
+    "selected_model": false
+  }
+}

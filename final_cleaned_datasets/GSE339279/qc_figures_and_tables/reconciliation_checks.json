@@ -1,0 +1,40 @@
+{
+  "libraries_with_labels": 142,
+  "matrix_libraries": 128,
+  "matrix_libraries_all_in_label_table": true,
+  "duplicate_sample_ids": 0,
+  "duplicate_gsm": 0,
+  "geo_fields_in_label_table_equal_parsed_series_matrix": true,
+  "raw_read_runs_checked": 142,
+  "raw_reads_vs_processed_total_linear_agree": 142,
+  "raw_reads_vs_GEO_sex_disagree": 34,
+  "raw_reads_vs_proposed_mapping_agree": 141,
+  "version_A_groups_128": {
+    "AD": 109,
+    "Control": 14,
+    "Other": 4,
+    "Missing": 1
+  },
+  "version_B_groups_128": {
+    "AD": 101,
+    "Unassigned": 12,
+    "Control": 11,
+    "Other": 4
+  },
+  "version_A_detailed_in_cohort": {
+    "AD": 44,
+    "AD_VaD": 36,
+    "AD_LBD": 29,
+    "Control": 14
+  },
+  "version_B_detailed_in_cohort": {
+    "AD": 39,
+    "AD_VaD": 36,
+    "AD_LBD": 26,
+    "Control": 11
+  },
+  "version_A_sex_mismatch_with_raw_reads": 32,
+  "version_B_sex_mismatch_with_raw_reads": 0,
+  "diagnosis_group_changes_A_to_B_among_both_in_cohort": 15,
+  "detailed_diagnosis_changes_A_to_B_among_assigned": 74
+}

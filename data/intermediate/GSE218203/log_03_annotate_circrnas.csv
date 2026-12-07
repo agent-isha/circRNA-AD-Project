@@ -1,0 +1,2 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+annotation,empirical build/convention test -> hg19 / 0-based start; strand+host gene only for both-end exon-boundary matches,matrix row IDs; Ensembl v108 GTF (hg38); UCSC ncbiRefSeq hg38 and hg19,GSE218203_circRNA_annotations.csv,197,197,13401,13401,GEO states hg38 but IDs fit hg19 (95.4% both-end matches); no features removed,03_annotate_circrnas

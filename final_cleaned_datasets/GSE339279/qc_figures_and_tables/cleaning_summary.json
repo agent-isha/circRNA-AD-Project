@@ -1,0 +1,42 @@
+{
+  "raw_shape": [
+    5296,
+    128
+  ],
+  "missing_values": 0,
+  "zero_fraction_all": 0.425,
+  "max_count_reconstruction_error": 3.268155523983296e-09,
+  "approved_exclusions": 63,
+  "pca_features": 2794,
+  "pca_explained_variance_PC1_5": [
+    0.125,
+    0.0568,
+    0.0199,
+    0.0174,
+    0.0148
+  ],
+  "flagged_samples": {
+    "1021": "PC3 extreme",
+    "1204": "extreme total reads",
+    "1211": "low detection",
+    "1220": "low detection;low correlation;PC1 extreme",
+    "1221": "PC3 extreme",
+    "1223": "extreme total reads"
+  },
+  "versions": {
+    "A": {
+      "samples": 123,
+      "AD": 109,
+      "Control": 14,
+      "features_after": 5233,
+      "zero_in_cohort_removed": 0
+    },
+    "B": {
+      "samples": 112,
+      "AD": 101,
+      "Control": 11,
+      "features_after": 5233,
+      "zero_in_cohort_removed": 0
+    }
+  }
+}

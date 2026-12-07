@@ -1,0 +1,49 @@
+{
+  "chain_file": "UCSC hg19ToHg38.over.chain.gz",
+  "n_features": 13401,
+  "hg38_ID_assigned": 13360,
+  "hg38_ID_assigned_in_cleaned_matrix": 8357,
+  "by_rule": {
+    "U1_exact": 13111,
+    "P1_span_changed_on_exons": 249
+  },
+  "no_hg38_ID": 41,
+  "no_hg38_ID_in_cleaned_matrix": 24,
+  "lifted": 13111,
+  "span_changed": 251,
+  "failed": 39,
+  "failure_reasons": {
+    "region is inverted in the new build": 36,
+    "ends map to different chains": 3
+  },
+  "span_changed_detail": {
+    "abs_delta_1bp": 168,
+    "abs_delta_2_to_10bp": 45,
+    "abs_delta_over_10bp": 38,
+    "hg19_both_ends_on_exons": 239,
+    "hg38_both_ends_on_exons_Ensembl_or_RefSeq": 249,
+    "hg38_host_gene_equals_hg19_RefSeq": 239,
+    "in_cleaned_matrix": 173,
+    "in_cleaned_matrix_and_hg38_on_exons": 171
+  },
+  "lifted_but_changed_chromosome": 0,
+  "lifted_in_cleaned_matrix": 8186,
+  "failed_in_cleaned_matrix": 22,
+  "duplicate_hg38_coordinates_among_assigned": 0,
+  "validation": {
+    "scope": "the 'lifted' set only",
+    "both_ends_on_exon_boundaries_hg19_RefSeq": 12524,
+    "both_ends_on_exon_boundaries_hg38_RefSeq": 12573,
+    "both_ends_on_exon_boundaries_hg38_Ensembl": 12691,
+    "annotated_in_hg19_but_not_hg38_RefSeq": 0,
+    "host_gene_identical_hg19_vs_hg38_RefSeq": 12489,
+    "host_gene_differs_hg19_vs_hg38_RefSeq": 35
+  },
+  "U8_candidate": {
+    "Original_ID": "chrX_139865339_139866824",
+    "hg38_ID": "chrX:140783174-140784659",
+    "Ensembl_v108_genes_overlapping": "CDR1(-);LINC00632(+)",
+    "hg38_host_gene_Ensembl": "LINC00632",
+    "hg38_host_gene_RefSeq": ""
+  }
+}

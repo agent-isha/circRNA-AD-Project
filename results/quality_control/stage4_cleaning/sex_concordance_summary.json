@@ -1,0 +1,58 @@
+{
+  "recorded vs total_linear": {
+    "n": 142,
+    "agree": 108
+  },
+  "recorded vs polyAplus_linear": {
+    "n": 142,
+    "agree": 108
+  },
+  "recorded vs total_circ": {
+    "n": 128,
+    "agree": 96
+  },
+  "recorded vs polyAminus_circ": {
+    "n": 128,
+    "agree": 95
+  },
+  "total_linear vs polyAplus_linear": {
+    "n": 142,
+    "agree": 142
+  },
+  "total_linear vs total_circ": {
+    "n": 128,
+    "agree": 128
+  },
+  "total_linear vs polyAminus_circ": {
+    "n": 128,
+    "agree": 127
+  },
+  "polyAplus_linear vs total_circ": {
+    "n": 128,
+    "agree": 128
+  },
+  "polyAplus_linear vs polyAminus_circ": {
+    "n": 128,
+    "agree": 127
+  },
+  "total_circ vs polyAminus_circ": {
+    "n": 128,
+    "agree": 127
+  },
+  "total_linear inferred counts": {
+    "Male": 107,
+    "Female": 35
+  },
+  "polyAplus_linear inferred counts": {
+    "Male": 107,
+    "Female": 35
+  },
+  "total_circ inferred counts": {
+    "Male": 100,
+    "Female": 28
+  },
+  "polyAminus_circ inferred counts": {
+    "Male": 99,
+    "Female": 29
+  }
+}

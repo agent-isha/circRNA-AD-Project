@@ -1,0 +1,5 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+export,write published matrix unchanged as CSV,raw .tab.gz,GSE218203_expression_original_RPM.csv,197,197,13401,13401,no value changes,05_clean_expression
+sample restriction,keep 83 TCPY AD/HC samples (from step 2),original RPM,GSE218203_expression_cleaned_RPM.csv,197,83,13401,13401,114 non-TCPY samples excluded,05_clean_expression
+feature filter,drop circRNAs with zero reads in all 83 TCPY samples,TCPY RPM,GSE218203_expression_cleaned_RPM.csv,83,83,13401,8381,5020 removed; no other feature filter applied,05_clean_expression
+transformation,voom-style log-CPM with 0.5-read pseudocount,recovered counts + total mapped reads,GSE218203_expression_log2_RPM.csv,83,83,8381,8381,log2((count + 0.5) / (total_mapped_reads + 1) * 1e6); counts recovered exactly from RPM,05_clean_expression

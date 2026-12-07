@@ -1,0 +1,12 @@
+{
+  "files": 23,
+  "required_raw_files_ok": true,
+  "problems": [],
+  "raw_files_without_recorded_checksum": [
+    "data/raw/GSE339279/GSE339279_polyAminus_circrnaFPB_128samples.csv.gz",
+    "data/raw/GSE339279/GSE339279_polyAplus_linearTPM_142samples.csv.gz",
+    "data/raw/GSE339279/GSE339279_totalRiboM_linearTPM_142samples.csv.gz",
+    "data/raw/GSE339279/MANIFEST.md",
+    "data/raw/GSE218203/MANIFEST.md"
+  ]
+}

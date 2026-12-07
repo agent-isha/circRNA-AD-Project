@@ -1,0 +1,19 @@
+Lit_LR_L2 [PRIMARY]          AUC 0.655 +/- 0.030 (10s)
+Lit_LR_ElasticNet            AUC 0.683 +/- 0.007 (7s)
+Lit_RandomForest             AUC 0.667 +/- 0.033 (43s)
+Lit_plus_covariates_LR       AUC 0.695 +/- 0.025 (8s)
+Lit_exact_only_LR            AUC 0.621 +/- 0.038 (6s)
+permutation done (257s): p = 0.025
+random panels done (254s)
+                                    Group                  Model  ROC_AUC_mean  ROC_AUC_sd   ROC_AUC_CI95  Balanced_accuracy_mean  Sensitivity_mean  Specificity_mean  Median_features_used
+                         Literature panel    Lit_LR_L2 [PRIMARY]         0.655       0.030  [0.511, 0.75]                   0.574             0.828             0.320                   9.0
+                         Literature panel      Lit_LR_ElasticNet         0.683       0.007  [0.546, 0.78]                   0.639             0.684             0.595                   7.0
+                         Literature panel       Lit_RandomForest         0.667       0.033 [0.599, 0.815]                   0.619             0.633             0.605                   9.0
+            Literature panel + covariates Lit_plus_covariates_LR         0.695       0.025 [0.559, 0.783]                   0.629             0.837             0.420                  13.0
+Literature panel (exact coordinates only)      Lit_exact_only_LR         0.621       0.038 [0.583, 0.796]                   0.541             0.786             0.295                   2.0
+         Earlier models (07, same splits)      LR_ElasticNet_all         0.719       0.023 [0.609, 0.831]                   0.638             0.647             0.630                 129.0
+         Earlier models (07, same splits)              LR_L2_all         0.699       0.032  [0.57, 0.798]                   0.636             0.702             0.570                 246.0
+         Earlier models (07, same splits)     Covariates_only_LR         0.597       0.046 [0.451, 0.694]                   0.572             0.758             0.385                   4.0
+         Earlier models (07, same splits)         Dummy_majority         0.500       0.000     [0.5, 0.5]                   0.500             1.000             0.000                   4.0
+paired AUC differences: {'Lit_LR_L2 minus LR_ElasticNet_all': [-0.231, 0.033], 'Lit_LR_L2 minus LR_L2_all': [-0.201, 0.069], 'Lit_LR_L2 minus Covariates_only_LR': [-0.092, 0.222], 'Lit_LR_L2 minus Dummy_majority': [0.001, 0.251]}
+random panels: mean 0.55 fraction >= literature 0.155

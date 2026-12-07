@@ -1,0 +1,107 @@
+{
+  "geo_as_published_sex_mismatches": 34,
+  "best_model": {
+    "b1_sorted_position_range": [
+      29,
+      31
+    ],
+    "b2_sorted_position_range": [
+      69,
+      69
+    ],
+    "b1_library_range": [
+      "1037",
+      "1039"
+    ],
+    "b2_library_range": [
+      "1082",
+      "1082"
+    ],
+    "agree": 140,
+    "mismatch": 0
+  },
+  "evidence_by_segment": {
+    "segment_1": {
+      "shift_-1": {
+        "sex_agree": "14/30",
+        "rqn_cv_r": 0.197
+      },
+      "shift_0": {
+        "sex_agree": "31/31",
+        "rqn_cv_r": 0.736
+      },
+      "shift_1": {
+        "sex_agree": "15/31",
+        "rqn_cv_r": 0.302
+      },
+      "shift_2": {
+        "sex_agree": "21/31",
+        "rqn_cv_r": -0.009
+      },
+      "shift_3": {
+        "sex_agree": "13/31",
+        "rqn_cv_r": -0.101
+      }
+    },
+    "segment_2": {
+      "shift_-1": {
+        "sex_agree": "26/38",
+        "rqn_cv_r": 0.276
+      },
+      "shift_0": {
+        "sex_agree": "30/38",
+        "rqn_cv_r": 0.107
+      },
+      "shift_1": {
+        "sex_agree": "37/38",
+        "rqn_cv_r": 0.749
+      },
+      "shift_2": {
+        "sex_agree": "30/38",
+        "rqn_cv_r": -0.481
+      },
+      "shift_3": {
+        "sex_agree": "29/38",
+        "rqn_cv_r": -0.381
+      }
+    },
+    "segment_3": {
+      "shift_-1": {
+        "sex_agree": "49/73",
+        "rqn_cv_r": -0.27
+      },
+      "shift_0": {
+        "sex_agree": "47/73",
+        "rqn_cv_r": 0.291
+      },
+      "shift_1": {
+        "sex_agree": "48/72",
+        "rqn_cv_r": 0.256
+      },
+      "shift_2": {
+        "sex_agree": "71/71",
+        "rqn_cv_r": 0.812
+      },
+      "shift_3": {
+        "sex_agree": "46/70",
+        "rqn_cv_r": -0.234
+      }
+    }
+  },
+  "circ_matrix_effect": {
+    "n_samples": 128,
+    "diagnosis_label_changes": 82,
+    "control_ad_flips_unambiguous": 24,
+    "groups_geo_as_published": {
+      "AD": 109,
+      "Control": 14,
+      "excluded": 5
+    },
+    "groups_proposed_excluding_ambiguous": {
+      "AD": 101,
+      "Control": 11,
+      "excluded": 4
+    },
+    "n_ambiguous": 12
+  }
+}

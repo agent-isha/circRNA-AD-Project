@@ -1,0 +1,69 @@
+{
+  "selected_configuration": "LR_ElasticNet_all",
+  "trained_on": "all 83 GSE218203 TCPY donors (43 AD / 40 HC)",
+  "target": {
+    "AD": 1,
+    "HC": 0
+  },
+  "threshold": 0.5,
+  "tuned_hyperparameters_full_data": {
+    "clf__C": "1.0",
+    "clf__l1_ratio": "0.2"
+  },
+  "inner_cv_auc_full_data_tuning": 0.6513636363636364,
+  "pipeline_steps": {
+    "pick": {
+      "class": "ColumnPicker"
+    },
+    "detect": {
+      "min_frac": 0.2,
+      "n_kept": 254
+    },
+    "scale": {
+      "n_features": 254,
+      "note": "mean_/scale_ stored inside the joblib pipeline"
+    },
+    "clf": {
+      "class": "LogisticRegression",
+      "params": {
+        "C": "1.0",
+        "class_weight": "None",
+        "dual": "False",
+        "fit_intercept": "True",
+        "intercept_scaling": "1",
+        "l1_ratio": "0.2",
+        "max_iter": "20000",
+        "multi_class": "deprecated",
+        "n_jobs": "None",
+        "penalty": "elasticnet",
+        "random_state": "None",
+        "solver": "saga",
+        "tol": "0.0001",
+        "verbose": "0",
+        "warm_start": "False"
+      }
+    }
+  },
+  "n_features_used": 139,
+  "input_columns": "circRNA columns = GSE218203 Original_ID (hg19) from the cleaned log2-RPM matrix (samples as rows); covariate columns as in 07_ml_nested_cv.build_inputs",
+  "performance_estimate": "see model_comparison.csv (nested CV). The full-data model itself is untested on independent data.",
+  "not_for_clinical_use": true,
+  "random_seed": 0,
+  "cv_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "versions": {
+    "python": "3.13.9",
+    "sklearn": "1.7.2",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "joblib": "1.5.2"
+  },
+  "load_with": "joblib.load('final_model.joblib') with scripts/research on sys.path (ml_components)",
+  "sha256_model": "6c8b59f11e582c53e0a1c24ec818f7494a823a7505f54c3473319bfcb6bc6770"
+}

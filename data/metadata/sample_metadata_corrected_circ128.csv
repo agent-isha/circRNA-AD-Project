@@ -1,0 +1,129 @@
+library_name,geo_accession_of_data,run_accession,label_status,shift,metadata_taken_from_gsm,geo_ad_status,geo_sex,geo_age,geo_rqn,geo_batch,corrected_ad_status,corrected_sex,corrected_age,corrected_rqn,corrected_batch,sex_from_raw_reads,analysis_group
+1000,GSM9892306,SRR39739211,unchanged (segment 1),0,GSM9892306,AD,Female,77,3.8,Plate5,AD,Female,77,3.8,Plate5,Female,AD
+1001,GSM9892307,SRR39739210,unchanged (segment 1),0,GSM9892307,AD,Male,90,6.1,Plate4,AD,Male,90,6.1,Plate4,Male,AD
+1002,GSM9892308,SRR39739207,unchanged (segment 1),0,GSM9892308,AD,Male,70,4.2,Plate1-AD,AD,Male,70,4.2,Plate1-AD,Male,AD
+1006,GSM9892310,SRR39739209,unchanged (segment 1),0,GSM9892310,AD_VaD,Male,85,5.7,Plate1-AD,AD_VaD,Male,85,5.7,Plate1-AD,Male,AD
+1008,GSM9892311,SRR39739341,unchanged (segment 1),0,GSM9892311,AD_LBD,Male,73,5.8,Plate1-AD,AD_LBD,Male,73,5.8,Plate1-AD,Male,AD
+1009,GSM9892312,SRR39739342,unchanged (segment 1),0,GSM9892312,AD_VaD,Male,90+,5.4,Plate1-AD,AD_VaD,Male,90+,5.4,Plate1-AD,Male,AD
+1011,GSM9892313,SRR39739343,unchanged (segment 1),0,GSM9892313,AD_LBD,Female,84,3.4,Plate5,AD_LBD,Female,84,3.4,Plate5,Female,AD
+1012,GSM9892314,SRR39739274,unchanged (segment 1),0,GSM9892314,Control,Female,90+,7.2,Plate1-AD,Control,Female,90+,7.2,Plate1-AD,Female,Control
+1013,GSM9892315,SRR39739202,unchanged (segment 1),0,GSM9892315,AD_LBD,Female,89,5.4,Plate1-AD,AD_LBD,Female,89,5.4,Plate1-AD,Female,AD
+1015,GSM9892316,SRR39739203,unchanged (segment 1),0,GSM9892316,Control,Male,90+,5.8,Plate1-AD,Control,Male,90+,5.8,Plate1-AD,Male,Control
+1017,GSM9892318,SRR39739205,unchanged (segment 1),0,GSM9892318,AD,Male,76,3.8,Plate1-AD,AD,Male,76,3.8,Plate1-AD,Male,AD
+1019,GSM9892319,SRR39739206,unchanged (segment 1),0,GSM9892319,AD_VaD,Male,66,5.8,Plate1-AD,AD_VaD,Male,66,5.8,Plate1-AD,Male,AD
+1020,GSM9892320,SRR39739201,unchanged (segment 1),0,GSM9892320,AD_VaD,Male,81,4,Plate5,AD_VaD,Male,81,4,Plate5,Male,AD
+1021,GSM9892321,SRR39739200,unchanged (segment 1),0,GSM9892321,AD_VaD,Male,76,4.6,Plate1-AD,AD_VaD,Male,76,4.6,Plate1-AD,Male,AD
+1022,GSM9892322,SRR39739196,unchanged (segment 1),0,GSM9892322,AD_VaD,Male,81,6.6,Plate1-AD,AD_VaD,Male,81,6.6,Plate1-AD,Male,AD
+1024,GSM9892323,SRR39739281,unchanged (segment 1),0,GSM9892323,AD_VaD,Male,82,5.2,Plate1-AD,AD_VaD,Male,82,5.2,Plate1-AD,Male,AD
+1026,GSM9892325,SRR39739198,unchanged (segment 1),0,GSM9892325,AD,Male,86,5.2,Plate1-AD,AD,Male,86,5.2,Plate1-AD,Male,AD
+1028,GSM9892327,SRR39739276,unchanged (segment 1),0,GSM9892327,AD_VaD,Female,90+,3.5,Plate1-AD,AD_VaD,Female,90+,3.5,Plate1-AD,Female,AD
+1029,GSM9892328,SRR39739275,unchanged (segment 1),0,GSM9892328,Control,Male,69,6.2,Plate1-AD,Control,Male,69,6.2,Plate1-AD,Male,Control
+1030,GSM9892329,SRR39739340,unchanged (segment 1),0,GSM9892329,AD_LBD,Female,86,6.1,Plate1-AD,AD_LBD,Female,86,6.1,Plate1-AD,Female,AD
+1031,GSM9892330,SRR39739280,unchanged (segment 1),0,GSM9892330,AD,Male,59,8.7,Plate1-AD,AD,Male,59,8.7,Plate1-AD,Male,AD
+1032,GSM9892331,SRR39739279,unchanged (segment 1),0,GSM9892331,AD_VaD,Female,85,7.9,Plate1-AD,AD_VaD,Female,85,7.9,Plate1-AD,Female,AD
+1033,GSM9892332,SRR39739278,unassigned (break point),0,,AD,Male,81,7,Plate5,,,,,,Male,unassigned (break point)
+1035,GSM9892334,SRR39739406,unassigned (break point),0,,AD_LBD,Male,73,4,Plate1-AD,,,,,,Male,unassigned (break point)
+1037,GSM9892335,SRR39739405,unassigned (break point),0,,AD_VaD,Female,88,7.9,Plate1-AD,,,,,,Female,unassigned (break point)
+1039,GSM9892337,SRR39739338,unassigned (break point),1,,AD,Male,62,8.7,Plate1-AD,,,,,,Female,unassigned (break point)
+1040,GSM9892338,SRR39739337,unassigned (break point),1,,Control,Male,90+,3.7,Plate5,,,,,,Male,unassigned (break point)
+1043,GSM9892339,SRR39739336,unassigned (break point),1,,AD,Male,70,6.5,Plate1-AD,,,,,,Male,unassigned (break point)
+1044,GSM9892340,SRR39739411,unassigned (break point),1,,AD_VaD,Male,89,4.7,Plate1-AD,,,,,,Male,unassigned (break point)
+1045,GSM9892341,SRR39739410,corrected (shift +1),1,GSM9892340,AD,Male,80,5.6,Plate1-AD,AD_VaD,Male,89,4.7,Plate1-AD,Male,AD
+1047,GSM9892343,SRR39739408,corrected (shift +1),1,GSM9892342,AD_LBD,Male,83,6.4,Plate1-EH,AD,Male,78,7,Plate1-AD,Male,AD
+1049,GSM9892345,SRR39739335,corrected (shift +1),1,GSM9892344,AD_VaD,Female,90+,7,Plate1-EH,AD,Male,70,4.3,Plate5,Male,AD
+1050,GSM9892346,SRR39739404,corrected (shift +1),1,GSM9892345,AD,Male,79,3.5,Plate5,AD_VaD,Female,90+,7,Plate1-EH,Female,AD
+1051,GSM9892347,SRR39739273,corrected (shift +1),1,GSM9892346,AD,Female,83,4,Plate5,AD,Male,79,3.5,Plate5,Male,AD
+1052,GSM9892348,SRR39739272,corrected (shift +1),1,GSM9892347,AD,Female,83,5.8,Plate1-EH,AD,Female,83,4,Plate5,Female,AD
+1054,GSM9892349,SRR39739271,corrected (shift +1),1,GSM9892348,AD_VaD,Male,74,5.9,Plate1-EH,AD,Female,83,5.8,Plate1-EH,Female,AD
+1056,GSM9892350,SRR39739270,corrected (shift +1),1,GSM9892349,Other,Male,88,4.2,Plate1-EH,AD_VaD,Male,74,5.9,Plate1-EH,Male,AD
+1057,GSM9892351,SRR39739269,corrected (shift +1),1,GSM9892350,AD,Male,78,5.4,Plate1-EH,Other,Male,88,4.2,Plate1-EH,Male,excluded (Other)
+1058,GSM9892352,SRR39739268,corrected (shift +1),1,GSM9892351,AD,Male,76,5.3,Plate4,AD,Male,78,5.4,Plate1-EH,Male,AD
+1059,GSM9892353,SRR39739267,corrected (shift +1),1,GSM9892352,Control,Female,90+,7.9,Plate1-EH,AD,Male,76,5.3,Plate4,Male,AD
+1061,GSM9892355,SRR39739328,corrected (shift +1),1,GSM9892354,AD_VaD,Male,77,4.9,Plate5,AD_VaD,Female,90+,5.5,Plate1-EH,Female,AD
+1063,GSM9892356,SRR39739403,corrected (shift +1),1,GSM9892355,AD,Male,72,7.3,Plate5,AD_VaD,Male,77,4.9,Plate5,Male,AD
+1065,GSM9892358,SRR39739401,corrected (shift +1),1,GSM9892357,Other,Male,78,5.8,Plate1-EH,Control,Male,90+,3.3,Plate1-EH,Male,Control
+1066,GSM9892359,SRR39739400,corrected (shift +1),1,GSM9892358,AD_LBD,Male,82,4.9,Plate1-EH,Other,Male,78,5.8,Plate1-EH,Male,excluded (Other)
+1067,GSM9892360,SRR39739334,corrected (shift +1),1,GSM9892359,AD,Male,82,3.9,Plate1-EH,AD_LBD,Male,82,4.9,Plate1-EH,Male,AD
+1068,GSM9892361,SRR39739333,corrected (shift +1),1,GSM9892360,AD_LBD,Male,74,3.6,Plate1-EH,AD,Male,82,3.9,Plate1-EH,Male,AD
+1069,GSM9892362,SRR39739332,corrected (shift +1),1,GSM9892361,AD_LBD,Male,90+,4.5,Plate1-EH,AD_LBD,Male,74,3.6,Plate1-EH,Male,AD
+1070,GSM9892363,SRR39739331,corrected (shift +1),1,GSM9892362,Control,Male,85,8.5,Plate1-EH,AD_LBD,Male,90+,4.5,Plate1-EH,Male,AD
+1071,GSM9892364,SRR39739330,corrected (shift +1),1,GSM9892363,AD_LBD,Male,79,5.5,Plate1-EH,Control,Male,85,8.5,Plate1-EH,Male,Control
+1072,GSM9892365,SRR39739329,corrected (shift +1),1,GSM9892364,AD,Male,82,3.8,Plate1-EH,AD_LBD,Male,79,5.5,Plate1-EH,Male,AD
+1073,GSM9892366,SRR39739262,corrected (shift +1),1,GSM9892365,AD,Male,71,6,Plate1-EH,AD,Male,82,3.8,Plate1-EH,Male,AD
+1075,GSM9892368,SRR39739399,corrected (shift +1),1,GSM9892367,AD_VaD,Male,89,5,Plate1-EH,AD_LBD,Male,79,4.8,Plate1-EH,Male,AD
+1076,GSM9892369,SRR39739398,corrected (shift +1),1,GSM9892368,AD_LBD,Male,86,4.7,Plate5,AD_VaD,Male,89,5,Plate1-EH,Male,AD
+1077,GSM9892370,SRR39739397,corrected (shift +1),1,GSM9892369,AD_VaD,Male,77,5.7,Plate1-EH,AD_LBD,Male,86,4.7,Plate5,Male,AD
+1078,GSM9892371,SRR39739396,corrected (shift +1),1,GSM9892370,AD_VaD,Male,90+,4.9,Plate1-EH,AD_VaD,Male,77,5.7,Plate1-EH,Male,AD
+1079,GSM9892372,SRR39739265,unassigned (break point),1,,AD_LBD,Male,72,5.5,Plate1-EH,,,,,,Male,unassigned (break point)
+1080,GSM9892373,SRR39739264,unassigned (break point),1,,AD_LBD,Female,76,5.8,Plate1-EH,,,,,,Male,unassigned (break point)
+1081,GSM9892374,SRR39739263,unassigned (break point),1,,AD,Female,79,7.6,Plate1-EH,,,,,,Female,unassigned (break point)
+1083,GSM9892376,SRR39739320,unassigned (break point),2,,AD_LBD,Male,73,8,Plate1-EH,,,,,,Female,unassigned (break point)
+1085,GSM9892378,SRR39739259,unassigned (break point),2,,Control,Male,73,6.7,Plate1-EH,,,,,,Male,unassigned (break point)
+1086,GSM9892379,SRR39739258,corrected (shift +2),2,GSM9892377,Control,Male,85,6.9,Plate1-EH,AD_VaD,Male,90+,3.3,Plate1-EH,Male,AD
+1087,GSM9892380,SRR39739327,corrected (shift +2),2,GSM9892378,AD_LBD,Male,72,8.1,Plate5,Control,Male,73,6.7,Plate1-EH,Male,Control
+1090,GSM9892381,SRR39739326,corrected (shift +2),2,GSM9892379,AD,Female,90+,5.2,Plate1-EH,Control,Male,85,6.9,Plate1-EH,Male,Control
+1091,GSM9892382,SRR39739325,corrected (shift +2),2,GSM9892380,AD,Male,87,3.8,Plate5,AD_LBD,Male,72,8.1,Plate5,Male,AD
+1093,GSM9892383,SRR39739324,corrected (shift +2),2,GSM9892381,AD_VaD,Male,85,5.6,Plate1-EH,AD,Female,90+,5.2,Plate1-EH,Female,AD
+1094,GSM9892384,SRR39739323,corrected (shift +2),2,GSM9892382,AD,Male,78,3.3,Plate2-AD,AD,Male,87,3.8,Plate5,Male,AD
+1095,GSM9892385,SRR39739322,corrected (shift +2),2,GSM9892383,AD_VaD,Male,81,3.7,Plate2-AD,AD_VaD,Male,85,5.6,Plate1-EH,Male,AD
+1097,GSM9892386,SRR39739256,corrected (shift +2),2,GSM9892384,AD_VaD,Male,71,4.4,Plate2-AD,AD,Male,78,3.3,Plate2-AD,Male,AD
+1098,GSM9892387,SRR39739395,corrected (shift +2),2,GSM9892385,AD,Male,68,4.1,Plate2-AD,AD_VaD,Male,81,3.7,Plate2-AD,Male,AD
+1102,GSM9892388,SRR39739394,corrected (shift +2),2,GSM9892386,AD_LBD,Male,73,3.2,Plate4,AD_VaD,Male,71,4.4,Plate2-AD,Male,AD
+1103,GSM9892389,SRR39739393,corrected (shift +2),2,GSM9892387,AD_LBD,Male,82,6.9,Plate2-AD,AD,Male,68,4.1,Plate2-AD,Male,AD
+1105,GSM9892390,SRR39739392,corrected (shift +2),2,GSM9892388,AD,Male,64,4.2,Plate2-AD,AD_LBD,Male,73,3.2,Plate4,Male,AD
+1107,GSM9892391,SRR39739391,corrected (shift +2),2,GSM9892389,AD_LBD,Female,87,4,Plate2-AD,AD_LBD,Male,82,6.9,Plate2-AD,Male,AD
+1108,GSM9892392,SRR39739390,corrected (shift +2),2,GSM9892390,Control,Male,90+,3.5,Plate2-AD,AD,Male,64,4.2,Plate2-AD,Male,AD
+1109,GSM9892393,SRR39739389,corrected (shift +2),2,GSM9892391,AD_VaD,Male,82,6.3,Plate2-AD,AD_LBD,Female,87,4,Plate2-AD,Female,AD
+1112,GSM9892395,SRR39739257,corrected (shift +2),2,GSM9892393,AD_LBD,Male,70,4.7,Plate2-AD,AD_VaD,Male,82,6.3,Plate2-AD,Male,AD
+1113,GSM9892396,SRR39739318,corrected (shift +2),2,GSM9892394,AD_VaD,Female,56,4.2,Plate2-AD,AD_LBD,Male,90+,4.3,Plate2-AD,Male,AD
+1114,GSM9892397,SRR39739317,corrected (shift +2),2,GSM9892395,AD_VaD,Male,80,4.5,Plate2-AD,AD_LBD,Male,70,4.7,Plate2-AD,Male,AD
+1116,GSM9892398,SRR39739255,corrected (shift +2),2,GSM9892396,AD,Female,88,3.5,Plate2-AD,AD_VaD,Female,56,4.2,Plate2-AD,Female,AD
+1118,GSM9892399,SRR39739254,corrected (shift +2),2,GSM9892397,AD,Male,79,6.6,Plate2-AD,AD_VaD,Male,80,4.5,Plate2-AD,Male,AD
+1119,GSM9892400,SRR39739253,corrected (shift +2),2,GSM9892398,AD_VaD,Male,87,4.7,Plate2-AD,AD,Female,88,3.5,Plate2-AD,Female,AD
+1121,GSM9892401,SRR39739252,corrected (shift +2),2,GSM9892399,AD_LBD,Female,76,6.7,Plate5,AD,Male,79,6.6,Plate2-AD,Male,AD
+1122,GSM9892402,SRR39739251,corrected (shift +2),2,GSM9892400,AD,Male,79,4.9,Plate2-AD,AD_VaD,Male,87,4.7,Plate2-AD,Male,AD
+1124,GSM9892403,SRR39739250,corrected (shift +2),2,GSM9892401,AD_LBD,Male,83,4.8,Plate2-AD,AD_LBD,Female,76,6.7,Plate5,Female,AD
+1126,GSM9892404,SRR39739319,corrected (shift +2),2,GSM9892402,AD_LBD,Male,71,7.1,Plate2-AD,AD,Male,79,4.9,Plate2-AD,Male,AD
+1127,GSM9892405,SRR39739386,corrected (shift +2),2,GSM9892403,AD_LBD,Male,79,6.6,Plate2-AD,AD_LBD,Male,83,4.8,Plate2-AD,Male,AD
+1128,GSM9892406,SRR39739550,corrected (shift +2),2,GSM9892404,AD_VaD,Male,90+,4.9,Plate2-AD,AD_LBD,Male,71,7.1,Plate2-AD,Male,AD
+1129,GSM9892407,SRR39739549,corrected (shift +2),2,GSM9892405,AD_VaD,Female,78,6.1,Plate2-AD,AD_LBD,Male,79,6.6,Plate2-AD,Male,AD
+1130,GSM9892408,SRR39739548,corrected (shift +2),2,GSM9892406,AD,Female,80,5.9,Plate2-AD,AD_VaD,Male,90+,4.9,Plate2-AD,Male,AD
+1132,GSM9892409,SRR39739316,corrected (shift +2),2,GSM9892407,AD_VaD,Male,86,6.9,Plate2-AD,AD_VaD,Female,78,6.1,Plate2-AD,Female,AD
+1133,GSM9892410,SRR39739315,corrected (shift +2),2,GSM9892408,Control,Female,90+,8.1,Plate2-AD,AD,Female,80,5.9,Plate2-AD,Female,AD
+1136,GSM9892411,SRR39739311,corrected (shift +2),2,GSM9892409,AD,Male,75,4.7,Plate2-AD,AD_VaD,Male,86,6.9,Plate2-AD,Male,AD
+1138,GSM9892412,SRR39739314,corrected (shift +2),2,GSM9892410,AD,Male,79,4.7,Plate4,Control,Female,90+,8.1,Plate2-AD,Female,Control
+1139,GSM9892413,SRR39739313,corrected (shift +2),2,GSM9892411,AD,Male,90+,5.5,Plate2-AD,AD,Male,75,4.7,Plate2-AD,Male,AD
+1140,GSM9892414,SRR39739312,corrected (shift +2),2,GSM9892412,AD_VaD,Male,77,6.4,Plate2-AD,AD,Male,79,4.7,Plate4,Male,AD
+1141,GSM9892415,SRR39739387,corrected (shift +2),2,GSM9892413,AD_VaD,Male,88,5.2,Plate2-EH,AD,Male,90+,5.5,Plate2-AD,Male,AD
+1142,GSM9892416,SRR39739547,corrected (shift +2),2,GSM9892414,AD,Female,54,4.4,Plate2-EH,AD_VaD,Male,77,6.4,Plate2-AD,Male,AD
+1145,GSM9892417,SRR39739544,corrected (shift +2),2,GSM9892415,AD_LBD,Male,80,4.3,Plate4,AD_VaD,Male,88,5.2,Plate2-EH,Male,AD
+1147,GSM9892418,SRR39739546,corrected (shift +2),2,GSM9892416,AD_VaD,Male,84,3,Plate2-EH,AD,Female,54,4.4,Plate2-EH,Female,AD
+1149,GSM9892419,SRR39739545,corrected (shift +2),2,GSM9892417,AD,Male,68,3.1,Plate5,AD_LBD,Male,80,4.3,Plate4,Male,AD
+1150,GSM9892420,SRR39739310,corrected (shift +2),2,GSM9892418,AD_LBD,Male,80,5.2,Plate2-EH,AD_VaD,Male,84,3,Plate2-EH,Male,AD
+1152,GSM9892421,SRR39739309,corrected (shift +2),2,GSM9892419,AD,Male,76,7.9,Plate2-EH,AD,Male,68,3.1,Plate5,Male,AD
+1156,GSM9892422,SRR39739308,corrected (shift +2),2,GSM9892420,Other,Male,75,4.6,Plate2-EH,AD_LBD,Male,80,5.2,Plate2-EH,Male,AD
+1165,GSM9892423,SRR39739307,corrected (shift +2),2,GSM9892421,Control,Male,84,6.6,Plate2-EH,AD,Male,76,7.9,Plate2-EH,Male,AD
+1166,GSM9892424,SRR39739306,corrected (shift +2),2,GSM9892422,AD,Male,87,5,Plate2-EH,Other,Male,75,4.6,Plate2-EH,Male,excluded (Other)
+1168,GSM9892425,SRR39739305,corrected (shift +2),2,GSM9892423,AD_VaD,Male,76,8.6,Plate2-EH,Control,Male,84,6.6,Plate2-EH,Male,Control
+1171,GSM9892426,SRR39739304,corrected (shift +2),2,GSM9892424,AD,Male,80,3.1,Plate2-EH,AD,Male,87,5,Plate2-EH,Male,AD
+1172,GSM9892427,SRR39739193,corrected (shift +2),2,GSM9892425,AD_VaD,Male,90+,4.1,Plate4,AD_VaD,Male,76,8.6,Plate2-EH,Male,AD
+1174,GSM9892428,SRR39739543,corrected (shift +2),2,GSM9892426,AD_VaD,Female,84,6.2,Plate5,AD,Male,80,3.1,Plate2-EH,Male,AD
+1176,GSM9892429,SRR39739542,corrected (shift +2),2,GSM9892427,AD_LBD,Male,83,4.1,Plate2-EH,AD_VaD,Male,90+,4.1,Plate4,Male,AD
+1179,GSM9892430,SRR39739541,corrected (shift +2),2,GSM9892428,AD_VaD,Male,87,3.6,Plate5,AD_VaD,Female,84,6.2,Plate5,Female,AD
+1183,GSM9892431,SRR39739540,corrected (shift +2),2,GSM9892429,AD,Male,86,6,Plate3,AD_LBD,Male,83,4.1,Plate2-EH,Male,AD
+1186,GSM9892432,SRR39739539,corrected (shift +2),2,GSM9892430,AD,Female,81,3.4,Plate4,AD_VaD,Male,87,3.6,Plate5,Male,AD
+1195,GSM9892433,SRR39739538,corrected (shift +2),2,GSM9892431,AD_VaD,Male,80,5.6,Plate3,AD,Male,86,6,Plate3,Male,AD
+1204,GSM9892434,SRR39739537,corrected (shift +2),2,GSM9892432,AD_LBD,Male,83,3,Plate3,AD,Female,81,3.4,Plate4,Female,AD
+1205,GSM9892435,SRR39739195,corrected (shift +2),2,GSM9892433,AD_VaD,Male,80,3.9,Plate3,AD_VaD,Male,80,5.6,Plate3,Male,AD
+1207,GSM9892436,SRR39739194,corrected (shift +2),2,GSM9892434,AD,Male,65,6.8,Plate3,AD_LBD,Male,83,3,Plate3,Male,AD
+1209,GSM9892437,SRR39739299,corrected (shift +2),2,GSM9892435,AD,Male,75,7.9,Plate3,AD_VaD,Male,80,3.9,Plate3,Male,AD
+1210,GSM9892438,SRR39739472,corrected (shift +2),2,GSM9892436,Control,Female,82,7.8,Plate3,AD,Male,65,6.8,Plate3,Male,AD
+1211,GSM9892439,SRR39739192,corrected (shift +2),2,GSM9892437,AD_LBD,Male,79,4.6,Plate3,AD,Male,75,7.9,Plate3,Male,AD
+1215,GSM9892440,SRR39739191,corrected (shift +2),2,GSM9892438,AD,Male,86,5.1,Plate3,Control,Female,82,7.8,Plate3,Female,Control
+1216,GSM9892441,SRR39739190,corrected (shift +2),2,GSM9892439,Other,Male,80,3,Plate3,AD_LBD,Male,79,4.6,Plate3,Male,AD
+1217,GSM9892442,SRR39739189,corrected (shift +2),2,GSM9892440,AD_LBD,Male,72,7.5,Plate3,AD,Male,86,5.1,Plate3,Male,AD
+1218,GSM9892443,SRR39739188,corrected (shift +2),2,GSM9892441,AD,Male,78,7.9,Plate3,Other,Male,80,3,Plate3,Male,excluded (Other)
+1219,GSM9892444,SRR39739303,corrected (shift +2),2,GSM9892442,Control,Male,90+,7,Plate3,AD_LBD,Male,72,7.5,Plate3,Male,AD
+1220,GSM9892445,SRR39739302,corrected (shift +2),2,GSM9892443,AD,Female,83,3.7,Plate5,AD,Male,78,7.9,Plate3,Male,AD
+1221,GSM9892446,SRR39739301,corrected (shift +2),2,GSM9892444,NA,Female,90+,7.9,Plate1-AD,Control,Male,90+,7,Plate3,Male,Control
+1223,GSM9892447,SRR39739300,corrected (shift +2),2,GSM9892445,Control,Male,74,4.7,Plate1-EH,AD,Female,83,3.7,Plate5,Female,AD

@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "max_reconstruction_error": 3.4999914078071015e-10,
+    "total_bsj_reads_range": [
+      9502,
+      73174
+    ]
+  },
+  "sample_checks": {
+    "duplicate_sample_ids": 0,
+    "duplicate_donors": 0,
+    "non_hippocampus": 0,
+    "non_human": 0,
+    "empty_fields": {
+      "ad_status": 0,
+      "age": 0,
+      "sex": 0,
+      "batch": 0,
+      "rqn": 0
+    },
+    "donors_with_inconsistent_labels_across_libraries": 0,
+    "label_values": [
+      "AD",
+      "AD_LBD",
+      "AD_VaD",
+      "Control",
+      "NA",
+      "Other"
+    ]
+  },
+  "sex_check": {
+    "female_chrY_reads_per_10k_max": 31.66,
+    "male_chrY_reads_per_10k_min": 0.0,
+    "n_chrY_nonPAR_features": 15
+  },
+  "samples": {
+    "before": 128,
+    "after": 123,
+    "group_primary": {
+      "AD": 109,
+      "Control": 14
+    },
+    "group_pure_ad": {
+      "AD": 44,
+      "Control": 14
+    }
+  },
+  "features": {
+    "before": 5296,
+    "after": 5233,
+    "excluded_by_reason": {
+      "alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus": 46,
+      "chrY: encodes sex (cohort 75% male), not disease": 17
+    },
+    "multi_locus_kept_flagged": 13
+  },
+  "annotation": {
+    "match_type": {
+      "Ensembl v108 exact": 3182,
+      "RefSeq (UCSC ncbiRefSeq)": 1622,
+      "Ensembl v108 (different version)": 413,
+      "not found": 79
+    },
+    "kept_features_without_gene_symbol": 157,
+    "kept_strand_mismatch": 2,
+    "kept_outside_host_transcript": 4,
+    "kept_both_ends_on_exon_boundaries": 5158,
+    "kept_unique_host_genes": 3475,
+    "kept_host_gene_biotypes": {
+      "protein_coding": 3466,
+      "RefSeq (n/a)": 1593,
+      "lncRNA": 102,
+      "unmatched": 57,
+      "transcribed_unprocessed_pseudogene": 8,
+      "transcribed_processed_pseudogene": 4,
+      "unprocessed_pseudogene": 2,
+      "transcribed_unitary_pseudogene": 1
+    },
+    "kept_max_circRNAs_per_host_gene": 100
+  },
+  "zeros": {
+    "n_missing_values": 0,
+    "zero_fraction_overall": 0.4237,
+    "per_sample_zero_fraction_vs_total_bsj_reads_spearman": [
+      -0.869,
+      8.515906900989649e-39
+    ],
+    "per_sample_zero_fraction_vs_mapped_bases_spearman": [
+      -0.439,
+      3.856121096166846e-07
+    ],
+    "per_sample_zero_fraction_vs_rqn_spearman": [
+      0.101,
+      0.264263899337589
+    ],
+    "zero_fraction_median_control_vs_ad": [
+      0.385,
+      0.409
+    ],
+    "zero_fraction_control_vs_ad_mannwhitney_p": 0.2401468392718512,
+    "per_feature_zero_fraction_vs_mean_detected_count_spearman": [
+      -0.882,
+      0.0
+    ]
+  }
+}

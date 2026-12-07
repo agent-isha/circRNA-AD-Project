@@ -1,0 +1,42 @@
+{
+  "VIF_primary_design": {
+    "Age": 1.17,
+    "Sex_M": 1.048,
+    "PMI_hours": 1.37,
+    "RIN": 1.233,
+    "Batch11": 1.339
+  },
+  "max_VIF": 1.37,
+  "braak_by_diagnosis": {
+    "0.0": {
+      "AD": 0,
+      "HC": 9
+    },
+    "1.0": {
+      "AD": 0,
+      "HC": 12
+    },
+    "2.0": {
+      "AD": 0,
+      "HC": 11
+    },
+    "3.0": {
+      "AD": 0,
+      "HC": 4
+    },
+    "4.0": {
+      "AD": 0,
+      "HC": 4
+    },
+    "5.0": {
+      "AD": 11,
+      "HC": 0
+    },
+    "6.0": {
+      "AD": 32,
+      "HC": 0
+    }
+  },
+  "braak_used_as_covariate": false,
+  "reason": "Braak stage is part of the AD neuropathological definition; adjusting would remove the effect."
+}

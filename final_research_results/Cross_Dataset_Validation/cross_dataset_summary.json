@@ -1,0 +1,37 @@
+{
+  "convention_check_matches": {
+    "start-1_end-1": 0,
+    "start-1_end+0": 0,
+    "start-1_end+1": 0,
+    "start+0_end-1": 0,
+    "start+0_end+0": 3287,
+    "start+0_end+1": 0,
+    "start+1_end-1": 0,
+    "start+1_end+0": 0,
+    "start+1_end+1": 0
+  },
+  "common_circRNAs_by_coordinates": 3287,
+  "strand_conflicts_removed": 0,
+  "common_and_tested_in_both_main_models": 99,
+  "genome_wide_concordance": {
+    "339A": {
+      "n": 99,
+      "same_direction": 63,
+      "binomial_p_vs_0.5": 0.008633586943417947,
+      "spearman_logFC": -0.04904143475572047
+    },
+    "339B": {
+      "n": 99,
+      "same_direction": 65,
+      "binomial_p_vs_0.5": 0.0023946293575060097,
+      "spearman_logFC": 0.4008410636982065
+    }
+  },
+  "candidates": 13,
+  "categories": {
+    "FDR<0.10 in a GSE339279 scenario | Unable to validate (too sparse in GSE218203)": 3,
+    "frozen panel | Significant in both": 1,
+    "frozen panel | Unable to validate (not detected in GSE218203)": 1,
+    "frozen panel | Unable to validate (too sparse in GSE218203)": 8
+  }
+}

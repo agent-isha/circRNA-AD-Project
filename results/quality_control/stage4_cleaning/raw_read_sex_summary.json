@@ -1,0 +1,67 @@
+{
+  "runs_checked": 142,
+  "read_calls": {
+    "Male": 107,
+    "Female": 35
+  },
+  "marker_reads_median": 104,
+  "reads_vs": {
+    "GEO label": {
+      "compared": 142,
+      "agree": 108,
+      "disagree": 34
+    },
+    "processed total linear": {
+      "compared": 142,
+      "agree": 142,
+      "disagree": 0
+    },
+    "processed polyA+ linear": {
+      "compared": 142,
+      "agree": 142,
+      "disagree": 0
+    },
+    "processed total circRNA": {
+      "compared": 128,
+      "agree": 128,
+      "disagree": 0
+    },
+    "processed polyA- circRNA": {
+      "compared": 128,
+      "agree": 127,
+      "disagree": 1
+    },
+    "proposed corrected label": {
+      "compared": 142,
+      "agree": 141,
+      "disagree": 1
+    }
+  },
+  "among_GEO_vs_processed_discordant": {
+    "n": 34,
+    "reads_agree_with_GEO": 0,
+    "reads_agree_with_processed": 34
+  },
+  "by_proposed_segment": {
+    "0": {
+      "compared": 31,
+      "agree": 31,
+      "disagree": 0
+    },
+    "1": {
+      "compared": 38,
+      "agree": 30,
+      "disagree": 8
+    },
+    "2": {
+      "compared": 73,
+      "agree": 47,
+      "disagree": 26
+    }
+  },
+  "thresholds": {
+    "male_if_chrY_fraction_>=": 0.8,
+    "female_if_<=": 0.2,
+    "min_marker_reads": 20
+  }
+}

@@ -1,0 +1,77 @@
+Object_ID,Dataset,Operation,Reason,Original_Value,Final_Value
+chr1_KI270763v1_alt:176391-237429:-:ENST00000621831.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr1_KI270763v1_alt:282199-438666:+:NM_001350249,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr1_KI270763v1_alt:427809-438666:+:NM_001350246,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr1_KI270763v1_alt:557617-585156:-:ENST00000613395.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr1_KI270763v1_alt:625778-855380:-:ENST00000619536.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr11_KI270832v1_alt:111166-111756:+:NM_001286581_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr14_KI270847v1_alt:408419-410719:-:ENST00000613725.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr14_KI270847v1_alt:582232-611848:+:NM_020818_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270850v1_alt:341584-347091:-:NM_001079533_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270905v1_alt:508007-510400:-:NM_004667_4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270905v1_alt:2021395-2046565:-:NM_001355013_3,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270905v1_alt:2045265-2057484:-:NM_001355013_3,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270905v1_alt:4737609-4747949:-:NR_146104_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr15_KI270905v1_alt:5071488-5116525:-:NM_001103184,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr16_GL383557v1_alt:62646-73952:-:NM_001318391,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr16_KI270853v1_alt:166157-177083:-:NM_001134477,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr16_KI270855v1_alt:32578-33883:+:ENST00000633051.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr16_KI270855v1_alt:168475-171788:-:ENST00000621810.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_GL000258v2_alt:165535-166162:-:NM_014798,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_GL000258v2_alt:614751-616129:+:NM_001193465,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_GL000258v2_alt:691700-722162:+:NM_001193465,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_GL000258v2_alt:791725-801379:-:ENST00000626571.2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:743965-746359:-:ENST00000618519.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:1189250-1190272:+:ENST00000620004.2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:1483999-1489027:-:ENST00000619487.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:1676903-1683935:+:ENST00000633468.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:1679670-1704710:+:ENST00000633468.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:2396659-2402999:+:NM_014598,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270857v1_alt:2813005-2822239:-:ENST00000613180.2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270908v1_alt:165255-165882:-:NM_014798_3,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270908v1_alt:680492-698783:+:NM_001123066_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr17_KI270908v1_alt:872959-874337:-:NM_001193466_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr21_GL383581v2_alt:16051-27443:+:NM_001329128_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr22_GL383582v2_alt:119846-125537:-:NM_181492_4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr3_KI270777v1_alt:41463-64174:-:NM_001251962,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr5_GL339449v2_alt:1501083-1510913:+:ENST00000617085.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr5_KI270897v1_alt:1032573-1042403:+:ENST00000611966.3,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr6_KI270797v1_alt:35039-43373:+:ENST00000621205.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr6_KI270798v1_alt:44607-57788:+:ENST00000619268.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr6_KI270801v1_alt:414091-439326:-:ENST00000618924.4,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr7_GL383534v2_alt:3551-15925:+:NM_001364948,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr7_KI270806v1_alt:115936-129669:+:ENST00000633783.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr7_KI270806v1_alt:115936-141678:+:ENST00000632703.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr8_KI270822v1_alt:128747-163053:+:NM_001313994_2,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr8_KI270900v1_alt:236760-242755:+:NM_001346810,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chr8_KI270926v1_alt:40123-46296:+:ENST00000633645.1,GSE339279,remove circRNA (both versions),alternative-haplotype/unplaced contig; may duplicate a primary-assembly locus,present,removed
+chrY:1285777-1290509:+:NM_001161531_2,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:2266739-2425304:-:ENST00000334651.11_2,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:2953908-2961646:+:ENST00000383052.5,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:5056888-5100707:+:ENST00000333703.8,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:7341114-7371889:+:NR_028062,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:12686512-12709543:+:ENST00000651177.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:12709387-12722187:+:ENST00000651177.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:12720588-12739629:+:ENST00000651177.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:12909359-12913062:+:NM_001122665,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:12912962-12914649:+:NM_001122665,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:14622008-14723269:+:ENST00000643089.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:18839181-18877205:-:ENST00000651734.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:19041369-19068798:-:ENST00000652699.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:19587209-19587507:+:ENST00000407724.7,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:19739527-19741857:-:NM_001146706,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:20507351-20521300:-:ENST00000666990.1,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+chrY:26328945-26337521:-:ENST00000367272.4,GSE339279,remove circRNA (both versions),"chrY: encodes sex (cohort 75% male), not disease",present,removed
+matrix_version_A,GSE339279,sample restriction,version A AD-vs-Control cohort; excluded libraries in GSE339279_excluded_samples.csv,128 samples,123 samples
+matrix_version_A,GSE339279,feature filter summary,approved Stage 4 exclusions + zero in cohort,5296 circRNAs,5233 circRNAs
+log2_matrix_version_A,GSE339279,transformation (additional file),variance-stabilising log scale with a half-read pseudocount at each sample's depth,FPB,log2((count + 0.5) / mapped_bases_billions)
+matrix_version_B,GSE339279,sample restriction,version B AD-vs-Control cohort; excluded libraries in GSE339279_excluded_samples.csv,128 samples,112 samples
+matrix_version_B,GSE339279,feature filter summary,approved Stage 4 exclusions + zero in cohort,5296 circRNAs,5233 circRNAs
+log2_matrix_version_B,GSE339279,transformation (additional file),variance-stabilising log scale with a half-read pseudocount at each sample's depth,FPB,log2((count + 0.5) / mapped_bases_billions)
+1021,GSE339279,flag sample (retained),PC3 extreme,retained,retained
+1204,GSE339279,flag sample (retained),extreme total reads,retained,retained
+1211,GSE339279,flag sample (retained),low detection,retained,retained
+1220,GSE339279,flag sample (retained),low detection;low correlation;PC1 extreme,retained,retained
+1221,GSE339279,flag sample (retained),PC3 extreme,retained,retained
+1223,GSE339279,flag sample (retained),extreme total reads,retained,retained
+all values,GSE339279,count recovery (additional file),FPB is an exact multiple of 1 read per sample; counts = FPB / FPB_per_read,FPB,integer counts

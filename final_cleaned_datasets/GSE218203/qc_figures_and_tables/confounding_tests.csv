@@ -1,0 +1,13 @@
+variable,test,AD_median,AD_IQR,AD_n,HC_median,HC_IQR,HC_n,p_value,note
+Age,Mann-Whitney U (two-sided),82.0,75-87.5,43,85.0,76-88,40,0.5201208488130113,
+PMI_hours,Mann-Whitney U (two-sided),3.0,3-5,43,3.0,2.27-5,40,0.42126692643551655,
+RIN,Mann-Whitney U (two-sided),7.1,6.55-7.85,43,7.8,7.15-8.33,40,0.008975789894756508,
+Total_mapped_reads,Mann-Whitney U (two-sided),62313030.0,5.71e+07-6.56e+07,43,63074473.0,5.86e+07-6.71e+07,40,0.26424763480404345,
+Total_BSJ_reads,Mann-Whitney U (two-sided),3201.0,2.56e+03-4.19e+03,43,3032.5,2.46e+03-4.12e+03,40,0.4199222692095289,
+Detected_circRNAs,Mann-Whitney U (two-sided),296.0,205-377,43,370.0,254-500,40,0.030073329624424466,
+Pct_back_spliced_reads,Mann-Whitney U (two-sided),0.0303,0.0278-0.0338,43,0.03035,0.0245-0.0344,40,0.5384105362476236,
+Pct_uniquely_mapped,Mann-Whitney U (two-sided),0.7236,0.686-0.759,43,0.7544,0.7-0.78,40,0.13861393392009472,
+Median_Spearman_to_others,Mann-Whitney U (two-sided),0.27624945482119423,0.231-0.311,43,0.31768477220334046,0.268-0.358,40,0.019406910341414875,
+Braak_Stage,Mann-Whitney U (two-sided),6.0,5.5-6,43,1.0,1-2,40,5.204297419385869e-16,defines diagnosis (not a confounder)
+Sex,Fisher exact (2x2),,"{'F': 29, 'M': 14}",43,,"{'F': 23, 'M': 17}",40,0.37322875930894583,
+Batch,Fisher exact (2x2),,"{'10': 18, '11': 25}",43,,"{'10': 18, '11': 22}",40,0.8268085222904233,

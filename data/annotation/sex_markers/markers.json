@@ -1,0 +1,152 @@
+{
+ "XIST": {
+  "group": "female",
+  "id": "ENSG00000229807",
+  "chrom": "X",
+  "start": 73820649,
+  "end": 73852714,
+  "assembly": "GRCh38",
+  "length": 32066,
+  "unmasked_bp": 24427
+ },
+ "RPS4Y1": {
+  "group": "male",
+  "id": "ENSG00000129824",
+  "chrom": "Y",
+  "start": 2841402,
+  "end": 2932000,
+  "assembly": "GRCh38",
+  "length": 90599,
+  "unmasked_bp": 33567
+ },
+ "DDX3Y": {
+  "group": "male",
+  "id": "ENSG00000067048",
+  "chrom": "Y",
+  "start": 12904108,
+  "end": 12920478,
+  "assembly": "GRCh38",
+  "length": 16371,
+  "unmasked_bp": 14542
+ },
+ "KDM5D": {
+  "group": "male",
+  "id": "ENSG00000012817",
+  "chrom": "Y",
+  "start": 19702298,
+  "end": 19745148,
+  "assembly": "GRCh38",
+  "length": 42851,
+  "unmasked_bp": 24970
+ },
+ "UTY": {
+  "group": "male",
+  "id": "ENSG00000183878",
+  "chrom": "Y",
+  "start": 13234577,
+  "end": 13480673,
+  "assembly": "GRCh38",
+  "length": 246097,
+  "unmasked_bp": 75576
+ },
+ "USP9Y": {
+  "group": "male",
+  "id": "ENSG00000114374",
+  "chrom": "Y",
+  "start": 12537650,
+  "end": 12860852,
+  "assembly": "GRCh38",
+  "length": 323203,
+  "unmasked_bp": 96979
+ },
+ "EIF1AY": {
+  "group": "male",
+  "id": "ENSG00000198692",
+  "chrom": "Y",
+  "start": 20575694,
+  "end": 20593154,
+  "assembly": "GRCh38",
+  "length": 17461,
+  "unmasked_bp": 11411
+ },
+ "ZFY": {
+  "group": "male",
+  "id": "ENSG00000067646",
+  "chrom": "Y",
+  "start": 2935201,
+  "end": 2982579,
+  "assembly": "GRCh38",
+  "length": 47379,
+  "unmasked_bp": 25707
+ },
+ "RPS4X": {
+  "group": "x_homolog",
+  "id": "ENSG00000198034",
+  "chrom": "X",
+  "start": 72255661,
+  "end": 72277344,
+  "assembly": "GRCh38",
+  "length": 21684,
+  "unmasked_bp": 10199
+ },
+ "DDX3X": {
+  "group": "x_homolog",
+  "id": "ENSG00000215301",
+  "chrom": "X",
+  "start": 41333348,
+  "end": 41364472,
+  "assembly": "GRCh38",
+  "length": 31125,
+  "unmasked_bp": 19275
+ },
+ "KDM5C": {
+  "group": "x_homolog",
+  "id": "ENSG00000126012",
+  "chrom": "X",
+  "start": 53176277,
+  "end": 53225422,
+  "assembly": "GRCh38",
+  "length": 49146,
+  "unmasked_bp": 24872
+ },
+ "KDM6A": {
+  "group": "x_homolog",
+  "id": "ENSG00000147050",
+  "chrom": "X",
+  "start": 44873130,
+  "end": 45114135,
+  "assembly": "GRCh38",
+  "length": 241006,
+  "unmasked_bp": 109468
+ },
+ "USP9X": {
+  "group": "x_homolog",
+  "id": "ENSG00000124486",
+  "chrom": "X",
+  "start": 41085346,
+  "end": 41236579,
+  "assembly": "GRCh38",
+  "length": 151234,
+  "unmasked_bp": 81562
+ },
+ "EIF1AX": {
+  "group": "x_homolog",
+  "id": "ENSG00000173674",
+  "chrom": "X",
+  "start": 20124519,
+  "end": 20141982,
+  "assembly": "GRCh38",
+  "length": 17464,
+  "unmasked_bp": 11821
+ },
+ "ZFX": {
+  "group": "x_homolog",
+  "id": "ENSG00000005889",
+  "chrom": "X",
+  "start": 24148970,
+  "end": 24216255,
+  "assembly": "GRCh38",
+  "length": 67286,
+  "unmasked_bp": 32602
+ }
+}

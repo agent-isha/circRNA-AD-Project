@@ -1,0 +1,13 @@
+{
+  "testable_rule": ">=1 read in >=10 AD and >=10 HC samples",
+  "cleaned_features": 8381,
+  "testable_features": 143,
+  "testable_without_hg38_ID": 2,
+  "testable_share_of_BSJ_reads": 0.5001,
+  "samples": {
+    "all": 83,
+    "S2_no_PCA_flagged": 80,
+    "S3_no_Braak4_HC": 79
+  },
+  "detected_circRNAs_vs_diagnosis_note": "log2Detected_z is used only in the U6 sensitivity model"
+}

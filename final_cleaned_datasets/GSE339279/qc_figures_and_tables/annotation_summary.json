@@ -1,0 +1,22 @@
+{
+  "features": 5296,
+  "assembly": "GRCh38",
+  "both_ends_on_exon_boundaries": 5199,
+  "host_gene_symbol_known": 5117,
+  "unique_host_gene_symbols": 3489,
+  "unique_host_gene_ids_ensembl": 2633,
+  "strand_values": {
+    "+": 2759,
+    "-": 2537
+  },
+  "flags": {
+    "host_gene_without_symbol": 100,
+    "not_both_ends_on_exon_boundaries": 97,
+    "host_transcript_not_found": 79,
+    "alt_contig": 46,
+    "multi_locus_transcript_suffix": 28,
+    "chrY": 17,
+    "outside_host_transcript": 5,
+    "strand_differs_from_host": 2
+  }
+}

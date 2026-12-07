@@ -1,0 +1,150 @@
+{
+  "matrix": {
+    "file": "GSE218203_Merge_circexplorer_BC197.filtered.enriched.normRPM.tab.gz",
+    "rows_circRNAs": 13401,
+    "columns_samples": 197,
+    "first_column_header": "transcript",
+    "dtypes": [
+      "float64"
+    ],
+    "missing_values": 0,
+    "negative_values": 0,
+    "zero_fraction": 0.9781,
+    "duplicate_row_ids": 0,
+    "duplicate_column_ids": 0,
+    "identical_duplicate_columns": 0,
+    "ids_matching_chr_start_end": 13401,
+    "ids_not_matching": [],
+    "value_max": 48.4320266327565,
+    "nonzero_value_quantiles": {
+      "0.01": 0.0048597649933311,
+      "0.5": 0.0373351002891357,
+      "0.99": 1.000729455248958
+    }
+  },
+  "rpm_definition": {
+    "samples_tested": 197,
+    "samples_with_min_value_equal_to_one_read": 197,
+    "samples_all_values_integer_multiples": 197,
+    "max_deviation_from_integer_overall": 4.638422979041934e-11,
+    "conclusion": "RPM = back-spliced reads x 1e6 / total_mapped_reads (S1); integer BSJ counts are recoverable"
+  },
+  "series_matrix": {
+    "file": "GSE218203_series_matrix.txt.gz",
+    "n_samples": 197,
+    "fields": [
+      "channel_count",
+      "contact_address",
+      "contact_city",
+      "contact_country",
+      "contact_department",
+      "contact_email",
+      "contact_institute",
+      "contact_laboratory",
+      "contact_name",
+      "contact_state",
+      "contact_zip/postal_code",
+      "data_processing",
+      "data_processing_2",
+      "data_processing_3",
+      "data_processing_4",
+      "data_row_count",
+      "extract_protocol_ch1",
+      "extract_protocol_ch1_2",
+      "geo_accession",
+      "geo_batch",
+      "geo_cell_type",
+      "geo_disease_state",
+      "geo_replicate",
+      "geo_source_sampleid",
+      "geo_source_subjectid",
+      "instrument_model",
+      "last_update_date",
+      "library_selection",
+      "library_source",
+      "library_strategy",
+      "molecule_ch1",
+      "organism_ch1",
+      "platform_id",
+      "relation",
+      "relation_2",
+      "source_name_ch1",
+      "status",
+      "submission_date",
+      "supplementary_file_1",
+      "taxid_ch1",
+      "title",
+      "type"
+    ],
+    "characteristics": {
+      "geo_disease_state": {
+        "HC": 109,
+        "AD": 43,
+        "ILB": 27,
+        "PD": 18
+      },
+      "geo_cell_type": {
+        "SNDA": 104,
+        "TCPY": 83,
+        "PBMC": 4,
+        "MCPY": 3,
+        "FB": 3
+      },
+      "geo_batch": {
+        "11": 47,
+        "5": 36,
+        "10": 36,
+        "3": 28,
+        "4": 27,
+        "2": 13,
+        "6": 10
+      },
+      "geo_replicate": {
+        "rep1": 192,
+        "rep2": 4,
+        "rep1.amplified": 1
+      }
+    }
+  },
+  "supplementary_s1": {
+    "file": "41467_2023_40348_MOESM4_ESM.xlsx",
+    "sheet": "S1. RNA sequencing summary",
+    "n_rows": 197,
+    "columns": [
+      "DX",
+      "SUBJECT_ID",
+      "SOURCE_SUBJECT_ID",
+      "BRAINcode version",
+      "AGE",
+      "SEX",
+      "PMI",
+      "Unified Lewy Body Staging System",
+      "AD Braak stage",
+      "SAMPLE_ID",
+      "SOURCE_SAMPLE_ID",
+      "CELL",
+      "CellType3",
+      "BATCH",
+      "REPLICATE",
+      "RIN",
+      "md5sum_R1",
+      "md5sum_R2",
+      "total_sequenced_reads (R1+R2 from raw fastq)",
+      "total_clean_reads (R1+R2 from filtered fastqc)",
+      "total_mapped_reads (-CF -x100)",
+      "Unmapped reads",
+      "total_unique_mappers (samflag: NH:i:1)",
+      "Mappability (flag when <60%)",
+      "% of uniquely mapped reads",
+      "% of back-spliced reads"
+    ],
+    "duplicate_SOURCE_SAMPLE_ID": 0,
+    "fields_requested_but_absent": [
+      "race/ethnicity",
+      "APOE",
+      "CERAD",
+      "cause of death",
+      "brain bank"
+    ]
+  }
+}

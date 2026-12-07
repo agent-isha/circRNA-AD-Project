@@ -1,0 +1,19 @@
+{
+  "features": 13401,
+  "assembly": "hg19 in source IDs; hg38 IDs added",
+  "strand_values": {
+    "+": 6459,
+    "-": 6331,
+    "unknown": 611
+  },
+  "host_gene_known_hg19": 12790,
+  "with_hg38_ID": 13360,
+  "flags": {
+    "host_gene_unknown": 611,
+    "one_to_many_genes": 121,
+    "overlapping_genes_on_both_strands": 73,
+    "no_hg38_ID": 41,
+    "chrY_nonPAR": 19,
+    "chrY_PAR": 5
+  }
+}

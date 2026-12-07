@@ -1,0 +1,2 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+DE inputs,testable-set filter (U3) + covariate table,"recovered counts, cleaned matrix IDs, metadata, sample QC",de_inputs/,83,83,8381,143,>=1 read in >=10 AD and >=10 HC samples,08_prepare_de_inputs

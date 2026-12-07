@@ -1,0 +1,7 @@
+ad_status,n,age_median,n_age_90plus,rqn_median,rqn_min,n_female
+Control,14,87.5,7,6.800000000000001,3.5,4
+AD,44,79.0,2,5.15,3.1,10
+AD_VaD,36,83.0,6,5.2,3.0,7
+AD_LBD,29,79.0,1,5.2,3.0,6
+Other,4,79.0,0,4.4,3.0,0
+NA,1,90.0,1,7.9,7.9,1

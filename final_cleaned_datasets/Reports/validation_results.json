@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "failures": [],
+  "datasets": {
+    "GSE339279_A": {
+      "expression_shape": [
+        5233,
+        123
+      ],
+      "metadata_rows": 128,
+      "cohort": 123,
+      "groups_in_cohort": {
+        "AD": 109,
+        "Control": 14
+      }
+    },
+    "GSE339279_B": {
+      "expression_shape": [
+        5233,
+        112
+      ],
+      "metadata_rows": 128,
+      "cohort": 112,
+      "groups_in_cohort": {
+        "AD": 101,
+        "Control": 11
+      }
+    },
+    "GSE218203": {
+      "expression_shape": [
+        8381,
+        83
+      ],
+      "log2_shape": [
+        8381,
+        83
+      ],
+      "metadata_rows": 83,
+      "groups": {
+        "AD": 43,
+        "HC": 40
+      },
+      "excluded": 114
+    }
+  },
+  "zip": "final_cleaned_datasets.zip",
+  "zip_bytes": 13396494,
+  "files_in_zip": 84
+}

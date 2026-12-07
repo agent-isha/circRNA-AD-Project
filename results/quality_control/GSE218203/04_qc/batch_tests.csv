@@ -1,0 +1,8 @@
+variable,test,medians_by_batch,p_value
+RIN,Mann-Whitney U batch 10 vs 11,"{'10': 7.6, '11': 7.2}",0.1303667247336241
+Age,Mann-Whitney U batch 10 vs 11,"{'10': 86.0, '11': 80.0}",0.0017640796905548214
+PMI_hours,Mann-Whitney U batch 10 vs 11,"{'10': 3.0, '11': 4.0}",0.005558619445559319
+Total_mapped_reads,Mann-Whitney U batch 10 vs 11,"{'10': 63483508.5, '11': 61162903.0}",0.1260397445488372
+Total_BSJ_reads,Mann-Whitney U batch 10 vs 11,"{'10': 3283.5, '11': 2967.0}",0.22516347039113038
+Detected_circRNAs,Mann-Whitney U batch 10 vs 11,"{'10': 379.0, '11': 276.0}",0.0005501125275082796
+Sex,Fisher exact,"{'F': {'10': 24, '11': 28}, 'M': {'10': 12, '11': 19}}",0.6476045035201443

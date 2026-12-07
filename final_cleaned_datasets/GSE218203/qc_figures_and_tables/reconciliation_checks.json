@@ -1,0 +1,81 @@
+{
+  "found": {
+    "samples": 83,
+    "AD": 43,
+    "HC": 40,
+    "unique_donors": 83,
+    "cell_types": [
+      "TCPY"
+    ],
+    "excluded": 114,
+    "excluded_by_cell_type": {
+      "SNDA": 104,
+      "PBMC": 4,
+      "FB": 3,
+      "MCPY": 3
+    },
+    "missing_covariates": {
+      "Age": 0,
+      "Sex": 0,
+      "PMI_hours": 0,
+      "RIN": 0,
+      "Braak_Stage": 0,
+      "Batch": 0
+    }
+  },
+  "step02_checks": {
+    "matrix_columns": 197,
+    "in_S1": 197,
+    "in_GEO": 197,
+    "donor_id_S1_vs_GEO_mismatch": 0,
+    "cell_type_S1_vs_GEO_mismatch": 0,
+    "diagnosis_S1_vs_GEO_mismatch": 0,
+    "diagnosis_S1_vs_column_name_mismatch": 0,
+    "batch_S1_vs_GEO_mismatch": 0,
+    "donors_with_conflicting_diagnosis": 0,
+    "TCPY_samples": 83,
+    "included": 83,
+    "included_by_diagnosis": {
+      "AD": 43,
+      "HC": 40
+    },
+    "included_unique_donors": 83,
+    "included_replicate_values": {
+      "rep1": 83
+    },
+    "included_donors_with_other_cell_types": 11,
+    "included_donors_with_other_cell_types_by_dx": {
+      "HC": 11
+    },
+    "missing_covariates_in_included": {
+      "Donor_ID": 0,
+      "Cell_Type": 0,
+      "Diagnosis": 0,
+      "Age": 0,
+      "Sex": 0,
+      "PMI_hours": 0,
+      "RIN": 0,
+      "Braak_Stage": 0,
+      "Batch": 0
+    },
+    "excluded_by_reason": {
+      "not TCPY: cell type SNDA is not part of the AD-vs-HC comparison": 104,
+      "not TCPY: cell type PBMC is not part of the AD-vs-HC comparison": 4,
+      "not TCPY: cell type FB is not part of the AD-vs-HC comparison": 3,
+      "not TCPY: cell type MCPY is not part of the AD-vs-HC comparison": 3
+    },
+    "all_197_unique_donors": 186,
+    "all_197_missing": {
+      "PMI_hours": 7,
+      "Braak_Stage": 20,
+      "Lewy_Body_Stage_ULBSS": 87
+    }
+  },
+  "rpm_definition": {
+    "samples_tested": 197,
+    "samples_with_min_value_equal_to_one_read": 197,
+    "samples_all_values_integer_multiples": 197,
+    "max_deviation_from_integer_overall": 4.638422979041934e-11,
+    "conclusion": "RPM = back-spliced reads x 1e6 / total_mapped_reads (S1); integer BSJ counts are recoverable"
+  }
+}

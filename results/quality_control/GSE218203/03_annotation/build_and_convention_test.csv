@@ -1,0 +1,7 @@
+annotation,build,convention,shift,both_ends_same_gene,fraction
+UCSC ncbiRefSeq (hg19),hg19,0-based start,0,12790,0.9544
+Ensembl v108 (hg38),hg38,0-based start,0,66,0.0049
+UCSC ncbiRefSeq (hg38),hg38,0-based start,0,65,0.0049
+UCSC ncbiRefSeq (hg19),hg19,1-based start,-1,1,0.0001
+Ensembl v108 (hg38),hg38,1-based start,-1,0,0.0
+UCSC ncbiRefSeq (hg38),hg38,1-based start,-1,0,0.0

@@ -1,0 +1,621 @@
+{
+  "inspection": {
+    "matrix": {
+      "file": "GSE218203_Merge_circexplorer_BC197.filtered.enriched.normRPM.tab.gz",
+      "rows_circRNAs": 13401,
+      "columns_samples": 197,
+      "first_column_header": "transcript",
+      "dtypes": [
+        "float64"
+      ],
+      "missing_values": 0,
+      "negative_values": 0,
+      "zero_fraction": 0.9781,
+      "duplicate_row_ids": 0,
+      "duplicate_column_ids": 0,
+      "identical_duplicate_columns": 0,
+      "ids_matching_chr_start_end": 13401,
+      "value_max": 48.4320266327565,
+      "nonzero_value_quantiles": {
+        "0.01": 0.0048597649933311,
+        "0.5": 0.0373351002891357,
+        "0.99": 1.000729455248958
+      }
+    },
+    "rpm_definition": {
+      "samples_tested": 197,
+      "samples_with_min_value_equal_to_one_read": 197,
+      "samples_all_values_integer_multiples": 197,
+      "max_deviation_from_integer_overall": 4.638422979041934e-11,
+      "conclusion": "RPM = back-spliced reads x 1e6 / total_mapped_reads (S1); integer BSJ counts are recoverable"
+    },
+    "series_matrix": {
+      "file": "GSE218203_series_matrix.txt.gz",
+      "n_samples": 197,
+      "fields": [
+        "channel_count",
+        "contact_address",
+        "contact_city",
+        "contact_country",
+        "contact_department",
+        "contact_email",
+        "contact_institute",
+        "contact_laboratory",
+        "contact_name",
+        "contact_state",
+        "contact_zip/postal_code",
+        "data_processing",
+        "data_processing_2",
+        "data_processing_3",
+        "data_processing_4",
+        "data_row_count",
+        "extract_protocol_ch1",
+        "extract_protocol_ch1_2",
+        "geo_accession",
+        "geo_batch",
+        "geo_cell_type",
+        "geo_disease_state",
+        "geo_replicate",
+        "geo_source_sampleid",
+        "geo_source_subjectid",
+        "instrument_model",
+        "last_update_date",
+        "library_selection",
+        "library_source",
+        "library_strategy",
+        "molecule_ch1",
+        "organism_ch1",
+        "platform_id",
+        "relation",
+        "relation_2",
+        "source_name_ch1",
+        "status",
+        "submission_date",
+        "supplementary_file_1",
+        "taxid_ch1",
+        "title",
+        "type"
+      ],
+      "characteristics": {
+        "geo_disease_state": {
+          "HC": 109,
+          "AD": 43,
+          "ILB": 27,
+          "PD": 18
+        },
+        "geo_cell_type": {
+          "SNDA": 104,
+          "TCPY": 83,
+          "PBMC": 4,
+          "MCPY": 3,
+          "FB": 3
+        },
+        "geo_batch": {
+          "11": 47,
+          "5": 36,
+          "10": 36,
+          "3": 28,
+          "4": 27,
+          "2": 13,
+          "6": 10
+        },
+        "geo_replicate": {
+          "rep1": 192,
+          "rep2": 4,
+          "rep1.amplified": 1
+        }
+      }
+    },
+    "supplementary_s1": {
+      "file": "41467_2023_40348_MOESM4_ESM.xlsx",
+      "sheet": "S1. RNA sequencing summary",
+      "n_rows": 197,
+      "columns": [
+        "DX",
+        "SUBJECT_ID",
+        "SOURCE_SUBJECT_ID",
+        "BRAINcode version",
+        "AGE",
+        "SEX",
+        "PMI",
+        "Unified Lewy Body Staging System",
+        "AD Braak stage",
+        "SAMPLE_ID",
+        "SOURCE_SAMPLE_ID",
+        "CELL",
+        "CellType3",
+        "BATCH",
+        "REPLICATE",
+        "RIN",
+        "md5sum_R1",
+        "md5sum_R2",
+        "total_sequenced_reads (R1+R2 from raw fastq)",
+        "total_clean_reads (R1+R2 from filtered fastqc)",
+        "total_mapped_reads (-CF -x100)",
+        "Unmapped reads",
+        "total_unique_mappers (samflag: NH:i:1)",
+        "Mappability (flag when <60%)",
+        "% of uniquely mapped reads",
+        "% of back-spliced reads"
+      ],
+      "duplicate_SOURCE_SAMPLE_ID": 0,
+      "fields_requested_but_absent": [
+        "race/ethnicity",
+        "APOE",
+        "CERAD",
+        "cause of death",
+        "brain bank"
+      ]
+    }
+  },
+  "reconciliation": {
+    "matrix_columns": 197,
+    "in_S1": 197,
+    "in_GEO": 197,
+    "donor_id_S1_vs_GEO_mismatch": 0,
+    "cell_type_S1_vs_GEO_mismatch": 0,
+    "diagnosis_S1_vs_GEO_mismatch": 0,
+    "diagnosis_S1_vs_column_name_mismatch": 0,
+    "batch_S1_vs_GEO_mismatch": 0,
+    "donors_with_conflicting_diagnosis": 0,
+    "TCPY_samples": 83,
+    "included": 83,
+    "included_by_diagnosis": {
+      "AD": 43,
+      "HC": 40
+    },
+    "included_unique_donors": 83,
+    "included_replicate_values": {
+      "rep1": 83
+    },
+    "included_donors_with_other_cell_types": 11,
+    "included_donors_with_other_cell_types_by_dx": {
+      "HC": 11
+    },
+    "missing_covariates_in_included": {
+      "Donor_ID": 0,
+      "Cell_Type": 0,
+      "Diagnosis": 0,
+      "Age": 0,
+      "Sex": 0,
+      "PMI_hours": 0,
+      "RIN": 0,
+      "Braak_Stage": 0,
+      "Batch": 0
+    },
+    "excluded_by_reason": {
+      "not TCPY: cell type SNDA is not part of the AD-vs-HC comparison": 104,
+      "not TCPY: cell type PBMC is not part of the AD-vs-HC comparison": 4,
+      "not TCPY: cell type FB is not part of the AD-vs-HC comparison": 3,
+      "not TCPY: cell type MCPY is not part of the AD-vs-HC comparison": 3
+    },
+    "all_197_unique_donors": 186,
+    "all_197_missing": {
+      "PMI_hours": 7,
+      "Braak_Stage": 20,
+      "Lewy_Body_Stage_ULBSS": 87
+    }
+  },
+  "annotation": {
+    "n_features": 13401,
+    "geo_stated_assembly": "hg38 (series matrix data_processing)",
+    "empirical_build_and_convention": {
+      "annotation": "UCSC ncbiRefSeq (hg19)",
+      "build": "hg19",
+      "convention": "0-based start",
+      "both_ends_same_gene": 12790,
+      "fraction": 0.9544
+    },
+    "all_tests": [
+      {
+        "annotation": "UCSC ncbiRefSeq (hg19)",
+        "build": "hg19",
+        "convention": "0-based start",
+        "shift": 0,
+        "both_ends_same_gene": 12790,
+        "fraction": 0.9544
+      },
+      {
+        "annotation": "Ensembl v108 (hg38)",
+        "build": "hg38",
+        "convention": "0-based start",
+        "shift": 0,
+        "both_ends_same_gene": 66,
+        "fraction": 0.0049
+      },
+      {
+        "annotation": "UCSC ncbiRefSeq (hg38)",
+        "build": "hg38",
+        "convention": "0-based start",
+        "shift": 0,
+        "both_ends_same_gene": 65,
+        "fraction": 0.0049
+      },
+      {
+        "annotation": "UCSC ncbiRefSeq (hg19)",
+        "build": "hg19",
+        "convention": "1-based start",
+        "shift": -1,
+        "both_ends_same_gene": 1,
+        "fraction": 0.0001
+      },
+      {
+        "annotation": "Ensembl v108 (hg38)",
+        "build": "hg38",
+        "convention": "1-based start",
+        "shift": -1,
+        "both_ends_same_gene": 0,
+        "fraction": 0.0
+      },
+      {
+        "annotation": "UCSC ncbiRefSeq (hg38)",
+        "build": "hg38",
+        "convention": "1-based start",
+        "shift": -1,
+        "both_ends_same_gene": 0,
+        "fraction": 0.0
+      }
+    ],
+    "annotation_status": {
+      "both ends on exon boundaries of one gene": 12669,
+      "inside annotated gene(s), no exon-boundary match": 421,
+      "one end on an exon boundary": 163,
+      "both ends on exon boundaries; several genes, same strand": 121,
+      "intergenic / unannotated": 27
+    },
+    "strand": {
+      "+": 6459,
+      "-": 6331,
+      "unknown": 611
+    },
+    "flags": {
+      "one_to_many_genes": 121,
+      "overlapping_genes_on_both_strands": 73,
+      "chrY_nonPAR": 19,
+      "chrY_PAR": 5
+    },
+    "unique_host_genes": 3941,
+    "duplicate_coordinates": 0,
+    "span_bp_quantiles": {
+      "0.0": 71,
+      "0.5": 13958,
+      "0.99": 200803,
+      "1.0": 1375517
+    }
+  },
+  "qc": {
+    "samples": 83,
+    "features": 13401,
+    "counts_recovered_exactly": true,
+    "features_used_for_PCA_correlation": 38,
+    "pca_explained_variance_PC1_5": [
+      0.2095,
+      0.0576,
+      0.0537,
+      0.0487,
+      0.0476
+    ],
+    "flagged_samples": {
+      "AD_MGH1673_TCPY_11_rep1": {
+        "Diagnosis": "AD",
+        "Batch": "11",
+        "QC_flag": "PC1 extreme"
+      },
+      "AD_MGH1745_TCPY_11_rep1": {
+        "Diagnosis": "AD",
+        "Batch": "11",
+        "QC_flag": "PC3 extreme"
+      },
+      "HC_BN11-93_TCPY_11_rep1": {
+        "Diagnosis": "HC",
+        "Batch": "11",
+        "QC_flag": "PC3 extreme"
+      }
+    },
+    "sample_metric_ranges": {
+      "Total_mapped_reads": {
+        "count": 83.0,
+        "mean": 62968706.422,
+        "std": 8540166.584,
+        "min": 43348604.0,
+        "25%": 57859531.0,
+        "50%": 62658513.0,
+        "75%": 66165467.5,
+        "max": 111405312.0
+      },
+      "Total_BSJ_reads": {
+        "count": 83.0,
+        "mean": 3312.06,
+        "std": 1067.088,
+        "min": 1030.0,
+        "25%": 2508.0,
+        "50%": 3097.0,
+        "75%": 4177.0,
+        "max": 5507.0
+      },
+      "Detected_circRNAs": {
+        "count": 83.0,
+        "mean": 329.253,
+        "std": 141.68,
+        "min": 79.0,
+        "25%": 220.0,
+        "50%": 329.0,
+        "75%": 415.0,
+        "max": 679.0
+      },
+      "Zero_fraction": {
+        "count": 83.0,
+        "mean": 0.975,
+        "std": 0.011,
+        "min": 0.949,
+        "25%": 0.969,
+        "50%": 0.975,
+        "75%": 0.984,
+        "max": 0.994
+      },
+      "Median_Spearman_to_others": {
+        "count": 83.0,
+        "mean": 0.288,
+        "std": 0.072,
+        "min": 0.102,
+        "25%": 0.248,
+        "50%": 0.293,
+        "75%": 0.34,
+        "max": 0.44
+      }
+    },
+    "sex_check": {
+      "F": {
+        "count": 52.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 0.0
+      },
+      "M": {
+        "count": 31.0,
+        "mean": 0.972,
+        "std": 2.278,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.203,
+        "75%": 1.164,
+        "max": 12.414
+      }
+    },
+    "sex_check_discordant_candidates": {
+      "AD_BN11-27_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_BN11-38_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_MGH1362_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_MGH1363_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_MGH1673_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_UK1213_TCPY_10_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "AD_UK5136_TCPY_10_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_BN03-41_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_BN11-93_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_MGH1544_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_MGH1641_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_MGH1688_TCPY_11_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_UK1057_TCPY_10_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_UK1165_TCPY_10_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      },
+      "HC_UK1245_TCPY_10_rep1": {
+        "Recorded_sex": "M",
+        "chrY_nonPAR_BSJ_reads": 0,
+        "chrY_nonPAR_reads_per_1k_BSJ": 0.0
+      }
+    },
+    "HC_with_Braak_ge_4": {
+      "HC_BN08-40_TCPY_11_rep1": {
+        "Donor_ID": "BN08-40",
+        "Braak_Stage": 4.0,
+        "Age": 76,
+        "Sex": "M",
+        "RIN": 6.6,
+        "Batch": "11"
+      },
+      "HC_BN11-04_TCPY_11_rep1": {
+        "Donor_ID": "BN11-04",
+        "Braak_Stage": 4.0,
+        "Age": 88,
+        "Sex": "F",
+        "RIN": 7.8,
+        "Batch": "11"
+      },
+      "HC_BN11-15_TCPY_11_rep1": {
+        "Donor_ID": "BN11-15",
+        "Braak_Stage": 4.0,
+        "Age": 86,
+        "Sex": "M",
+        "RIN": 7.7,
+        "Batch": "11"
+      },
+      "HC_BN11-93_TCPY_11_rep1": {
+        "Donor_ID": "BN11-93",
+        "Braak_Stage": 4.0,
+        "Age": 82,
+        "Sex": "M",
+        "RIN": 7.9,
+        "Batch": "11"
+      }
+    },
+    "feature_flags": {
+      "flag_all_zero_in_TCPY": 5020,
+      "flag_single_sample": 4363,
+      "flag_single_sample_dominates": 186,
+      "flag_extreme_max_RPM": 5
+    },
+    "feature_detection": {
+      "detected_in_>=1": 8381,
+      "detected_in_>=10%": 608,
+      "detected_in_>=25%": 169,
+      "detected_in_>=50%": 38,
+      "detected_in_>=90%": 2
+    },
+    "overall_zero_fraction_TCPY": 0.9754,
+    "confounding_p_values": {
+      "Age": 0.5201,
+      "PMI_hours": 0.4213,
+      "RIN": 0.009,
+      "Total_mapped_reads": 0.2642,
+      "Total_BSJ_reads": 0.4199,
+      "Detected_circRNAs": 0.0301,
+      "Pct_back_spliced_reads": 0.5384,
+      "Pct_uniquely_mapped": 0.1386,
+      "Median_Spearman_to_others": 0.0194,
+      "Braak_Stage": 0.0,
+      "Sex": 0.3732,
+      "Batch": 0.8268
+    },
+    "top_pc_associations_p<0.01": [
+      {
+        "PC": "PC1",
+        "covariate": "RIN",
+        "statistic": "Spearman rho",
+        "value": 0.3532,
+        "p_value": 0.0011
+      },
+      {
+        "PC": "PC1",
+        "covariate": "Total_mapped_reads",
+        "statistic": "Spearman rho",
+        "value": 0.3546,
+        "p_value": 0.001
+      },
+      {
+        "PC": "PC1",
+        "covariate": "Total_BSJ_reads",
+        "statistic": "Spearman rho",
+        "value": 0.5329,
+        "p_value": 0.0
+      },
+      {
+        "PC": "PC1",
+        "covariate": "Detected_circRNAs",
+        "statistic": "Spearman rho",
+        "value": 0.8912,
+        "p_value": 0.0
+      },
+      {
+        "PC": "PC1",
+        "covariate": "Diagnosis",
+        "statistic": "Mann-Whitney U",
+        "value": NaN,
+        "p_value": 0.0098
+      },
+      {
+        "PC": "PC1",
+        "covariate": "Batch",
+        "statistic": "Mann-Whitney U",
+        "value": NaN,
+        "p_value": 0.0004
+      },
+      {
+        "PC": "PC2",
+        "covariate": "RIN",
+        "statistic": "Spearman rho",
+        "value": -0.3535,
+        "p_value": 0.001
+      },
+      {
+        "PC": "PC3",
+        "covariate": "Diagnosis",
+        "statistic": "Mann-Whitney U",
+        "value": NaN,
+        "p_value": 0.0
+      }
+    ]
+  },
+  "cleaning": {
+    "original_shape": [
+      13401,
+      197
+    ],
+    "cleaned_shape": [
+      8381,
+      83
+    ],
+    "features_removed_all_zero_in_TCPY": 5020,
+    "log2_definition": "log2((count + 0.5) / (total_mapped_reads + 1) * 1e6); counts recovered exactly from RPM",
+    "log2_floor_for_zero_range": [
+      -7.8,
+      -6.438
+    ],
+    "log2_value_range": [
+      -7.8,
+      5.598
+    ],
+    "max_abs_diff_log2_vs_log2(RPM+0.5e6/mapped)": 3.328123732160293e-08,
+    "candidate_analysis_filters_NOT_applied": {
+      ">=1 read in >=10% of samples": 608,
+      ">=1 read in >=25% of samples": 169,
+      ">=1 read in >=50% of samples": 38,
+      ">=2 reads in >=10% of samples": 470,
+      "filterByExpr-like (CPM>=0.160 in >=31 samples; lib=total mapped)": 12,
+      ">=1 read in >= 10 samples of EACH group (25% of smaller group)": 143
+    },
+    "missing_values": {
+      "original": 0,
+      "cleaned": 0,
+      "log2": 0
+    }
+  }
+}

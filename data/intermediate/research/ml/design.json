@@ -1,0 +1,331 @@
+{
+  "configs": {
+    "Dummy_majority": {
+      "group": "baseline",
+      "grid": {},
+      "random_iter": null
+    },
+    "Covariates_only_LR": {
+      "group": "B: clinical covariates only",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "Technical_only_LR": {
+      "group": "technical check",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "LR_L2_all [PRIMARY]": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "LR_L1_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__C": [
+          "0.01",
+          "0.02682695795279726",
+          "0.07196856730011521",
+          "0.19306977288832497",
+          "0.517947467923121",
+          "1.3894954943731375",
+          "3.727593720314938",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "LR_ElasticNet_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__C": [
+          "0.01",
+          "0.03",
+          "0.1",
+          "0.3",
+          "1.0"
+        ],
+        "clf__l1_ratio": [
+          "0.2",
+          "0.5",
+          "0.8"
+        ]
+      },
+      "random_iter": null
+    },
+    "SVM_linear_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__C": [
+          "0.0001",
+          "0.001",
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "SVM_RBF_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__C": [
+          "0.1",
+          "1.0",
+          "10.0"
+        ],
+        "clf__gamma": [
+          "scale",
+          "0.001",
+          "0.01"
+        ]
+      },
+      "random_iter": null
+    },
+    "RandomForest_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__max_depth": [
+          "None",
+          "3",
+          "5"
+        ],
+        "clf__min_samples_leaf": [
+          "1",
+          "3",
+          "5"
+        ],
+        "clf__max_features": [
+          "sqrt",
+          "0.1"
+        ],
+        "clf__class_weight": [
+          "None",
+          "balanced"
+        ]
+      },
+      "random_iter": 12
+    },
+    "GradientBoosting_all": {
+      "group": "A: circRNA only",
+      "grid": {
+        "clf__n_estimators": [
+          "100",
+          "300"
+        ],
+        "clf__learning_rate": [
+          "0.03",
+          "0.1"
+        ],
+        "clf__max_depth": [
+          "1",
+          "2",
+          "3"
+        ],
+        "clf__subsample": [
+          "0.7",
+          "1.0"
+        ]
+      },
+      "random_iter": 10
+    },
+    "FS_candidate_panel_LR": {
+      "group": "FS: GSE339279 frozen panel",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "FS_L1_select_LR": {
+      "group": "FS: L1 selection",
+      "grid": {
+        "select__estimator__C": [
+          "0.05",
+          "0.1",
+          "0.3",
+          "1.0"
+        ],
+        "clf__C": [
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "FS_MutualInfo_LR": {
+      "group": "FS: mutual information",
+      "grid": {
+        "select__k": [
+          "5",
+          "10",
+          "25",
+          "50",
+          "100"
+        ],
+        "clf__C": [
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "FS_RFE_LR": {
+      "group": "FS: recursive feature elimination",
+      "grid": {
+        "select__n_features_to_select": [
+          "5",
+          "10",
+          "25",
+          "50"
+        ],
+        "clf__C": [
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "FS_RFimportance_LR": {
+      "group": "FS: random-forest importance",
+      "grid": {
+        "select__max_features": [
+          "10",
+          "25",
+          "50"
+        ],
+        "clf__C": [
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "FS_stability_consensus_LR": {
+      "group": "FS: stability (consensus) selection",
+      "grid": {
+        "select__threshold": [
+          "0.5",
+          "0.7"
+        ],
+        "clf__C": [
+          "0.01",
+          "0.1",
+          "1.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "CircRNA_plus_covariates_LR": {
+      "group": "C: circRNA + covariates",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    },
+    "Panel_plus_covariates_LR": {
+      "group": "C: circRNA + covariates",
+      "grid": {
+        "clf__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "random_iter": null
+    }
+  },
+  "candidate_panel_in_GSE218203": [
+    "chr5_78734832_78752841",
+    "chr2_37105033_37121176",
+    "chr1_233334684_233372726",
+    "chr4_119026172_119064839",
+    "chrX_32305645_32366645",
+    "chr5_112102022_112137080",
+    "chr5_86627164_86633908",
+    "chr2_40366540_40405633",
+    "chr20_46252654_46262380"
+  ],
+  "min_detection_fraction": 0.2,
+  "outer": 5,
+  "inner": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "covariates": [
+    "Age",
+    "Sex_M",
+    "log2PMI",
+    "RIN"
+  ]
+}

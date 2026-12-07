@@ -1,0 +1,31 @@
+version,test,AD_median,Control_median,p_value
+A,Age_numeric_capped: AD vs Control (Mann-Whitney),80.0,87.5,0.009945138399746483
+A,RQN: AD vs Control (Mann-Whitney),5.2,6.800000000000001,0.009510659559744478
+A,Total_BSJ_reads: AD vs Control (Mann-Whitney),22632.0,27359.5,0.07127371478743567
+A,Detected_circRNAs: AD vs Control (Mann-Whitney),3091.0,3220.0,0.2401468392718512
+A,PC1: AD vs Control (Mann-Whitney),1.8285036312836682,8.765256079366846,0.31375251643100277
+A,PC2: AD vs Control (Mann-Whitney),-1.0547785000242318,-0.7469855694309155,0.7470582905326898
+A,PC3: AD vs Control (Mann-Whitney),1.7459447436120004,2.6768819458327386,0.5423881113337112
+A,Sex: AD vs Control (Fisher),"{'Female': 23, 'Male': 86}","{'Female': 4, 'Male': 10}",0.5054630054614713
+A,Age_90plus: AD vs Control (Fisher),"{False: 100, True: 9}","{False: 7, True: 7}",0.00033454817639060465
+A,Batch x diagnosis (chi-square),"{'Plate1-AD': 21, 'Plate1-EH': 21, 'Plate2-AD': 25, 'Plate2-EH': 9, 'Plate3': 10, 'Plate4': 7, 'Plate5': 16}","{'Plate1-AD': 3, 'Plate1-EH': 5, 'Plate2-AD': 2, 'Plate2-EH': 1, 'Plate3': 2, 'Plate4': 0, 'Plate5': 1}",0.7036438467386217
+A,PC1 by batch (Kruskal-Wallis),,,0.9196065080757521
+A,PC2 by batch (Kruskal-Wallis),,,2.736328100706587e-05
+A,PC3 by batch (Kruskal-Wallis),,,0.29579984075529725
+A,Detected_circRNAs by batch (Kruskal-Wallis),,,0.08618528751995817
+A,Total_BSJ_reads by batch (Kruskal-Wallis),,,0.06489114877241907
+B,Age_numeric_capped: AD vs Control (Mann-Whitney),80.0,85.0,0.03724985364384816
+B,RQN: AD vs Control (Mann-Whitney),4.9,6.9,0.0009309530950298331
+B,Total_BSJ_reads: AD vs Control (Mann-Whitney),23099.0,22279.0,0.5706793153153185
+B,Detected_circRNAs: AD vs Control (Mann-Whitney),3111.0,2941.0,0.2272642876020018
+B,PC1: AD vs Control (Mann-Whitney),3.0517709324991578,-8.482966356043864,0.04610220399298396
+B,PC2: AD vs Control (Mann-Whitney),-0.20802474960314873,-6.607097123662964,0.4284093665858947
+B,PC3: AD vs Control (Mann-Whitney),1.7459447436120004,7.5919572120651235,0.07049790678213601
+B,Sex: AD vs Control (Fisher),"{'Female': 21, 'Male': 80}","{'Female': 3, 'Male': 8}",0.699507464776963
+B,Age_90plus: AD vs Control (Fisher),"{False: 90, True: 11}","{False: 6, True: 5}",0.008725021797420856
+B,Batch x diagnosis (chi-square),"{'Plate1-AD': 17, 'Plate1-EH': 17, 'Plate2-AD': 26, 'Plate2-EH': 9, 'Plate3': 10, 'Plate4': 7, 'Plate5': 15}","{'Plate1-AD': 3, 'Plate1-EH': 4, 'Plate2-AD': 1, 'Plate2-EH': 1, 'Plate3': 2, 'Plate4': 0, 'Plate5': 0}",0.34011687055598067
+B,PC1 by batch (Kruskal-Wallis),,,0.11702765236890866
+B,PC2 by batch (Kruskal-Wallis),,,6.0581324812190214e-05
+B,PC3 by batch (Kruskal-Wallis),,,0.003863743633621943
+B,Detected_circRNAs by batch (Kruskal-Wallis),,,0.0005526554709444284
+B,Total_BSJ_reads by batch (Kruskal-Wallis),,,0.04588248144223584

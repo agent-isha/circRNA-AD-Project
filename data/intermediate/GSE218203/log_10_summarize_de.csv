@@ -1,0 +1,2 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+DE summary,"combine limma-voom models P,S1,S2,S3 + Mann-Whitney baseline",DE_*.csv,GSE218203_DE_combined.csv,83,83,143,143,primary FDR<0.05: 0,10_summarize_de

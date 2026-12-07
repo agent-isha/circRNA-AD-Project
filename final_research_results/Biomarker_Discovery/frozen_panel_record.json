@@ -1,0 +1,10 @@
+{
+  "rule": "nominal P < 0.05 in both GSE339279 primary models (A and B), same direction",
+  "n_candidates": 10,
+  "frozen_at": "2026-11-22T12:45:19",
+  "sha256": "a9c9490c373c148594d1cc3afc9252a0c23ebfec08bcf2dfcf612a9d376646f5",
+  "uses_GSE218203_labels": false,
+  "n_tested_in_both_versions": 1009,
+  "spearman_logFC_A_vs_B": 0.062,
+  "note": "GSE218203 DE results from an earlier session (all non-significant) existed; this rule uses only GSE339279."
+}

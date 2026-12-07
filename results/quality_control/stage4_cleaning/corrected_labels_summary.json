@@ -1,0 +1,24 @@
+{
+  "libraries": 142,
+  "label_status": {
+    "corrected (shift +2)": 69,
+    "corrected (shift +1)": 31,
+    "unchanged (segment 1)": 26,
+    "unassigned (break point)": 16
+  },
+  "corrected_sex_matches_raw_reads_assigned": "126/126",
+  "circ128_groups_geo_as_published": {
+    "AD": 109,
+    "Control": 14,
+    "excluded (Other)": 4,
+    "excluded (NA)": 1
+  },
+  "circ128_groups_corrected": {
+    "AD": 101,
+    "unassigned (break point)": 12,
+    "Control": 11,
+    "excluded (Other)": 4
+  },
+  "circ128_diagnosis_changed_among_assigned": 74,
+  "circ128_group_flips_among_assigned": 24
+}

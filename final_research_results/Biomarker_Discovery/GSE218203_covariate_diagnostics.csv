@@ -1,0 +1,9 @@
+variable,AD_median,HC_median,test,p_value
+Age,82.0,85.0,Mann-Whitney,0.5201208488130113
+PMI_hours,3.0,3.0,Mann-Whitney,0.42126692643551655
+RIN,7.1,7.8,Mann-Whitney,0.008975789894756508
+Braak_Stage,6.0,1.0,Mann-Whitney,5.204297419385869e-16
+log2_mapped,25.89303053453673,25.91053140269095,Mann-Whitney,0.26424763480404345
+Detected,296.0,370.0,Mann-Whitney,0.030073329624424466
+Sex_M,"{0: 29, 1: 14}","{0: 23, 1: 17}",Fisher,0.37322875930894583
+Batch11,"{0: 18, 1: 25}","{0: 18, 1: 22}",Fisher,0.8268085222904233

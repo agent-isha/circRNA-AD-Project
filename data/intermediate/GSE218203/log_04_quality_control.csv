@@ -1,0 +1,2 @@
+step,operation,input,output,samples_before,samples_after,features_before,features_after,details,script
+QC,"sample/feature QC metrics, PCA, outlier flags, sex check, confounding tests; nothing removed",RPM matrix (83 TCPY) + metadata + annotations,GSE218203_sample_QC.csv; GSE218203_feature_QC.csv,83,83,13401,13401,flagged samples: 3; counts recovered exactly,04_quality_control

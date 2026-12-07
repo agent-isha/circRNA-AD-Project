@@ -1,0 +1,8 @@
+Scenario,tested,FDR_lt_0_05,FDR_lt_0_10,P_lt_0_05,n_AD,n_Control,expected_P_lt_0_05_under_null
+GSE218203_main,143,0,0,11,43,40,7.2
+GSE218203_no_Braak4_HC,143,0,0,10,43,36,7.2
+GSE218203_plus_detection,143,1,3,12,43,40,7.2
+GSE339279_A_batch,1015,2,2,130,109,14,50.8
+GSE339279_A_primary,1015,1,3,138,109,14,50.8
+GSE339279_B_batch,1058,0,0,48,101,11,52.9
+GSE339279_B_primary,1058,0,0,47,101,11,52.9

@@ -1,0 +1,22 @@
+R version 4.4.3 (2025-02-28)
+Platform: aarch64-apple-darwin20.0.0
+Running under: macOS 26.2
+
+Matrix products: default
+BLAS/LAPACK: /opt/anaconda3/envs/circrna-r/lib/libopenblas.0.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] C/C.UTF-8/C/C/C/C
+
+time zone: Asia/Kolkata
+tzcode source: system (macOS)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.3  tools_4.4.3     grid_4.4.3      locfit_1.5-9.12
+[5] lattice_0.23-1  statmod_1.5.2  

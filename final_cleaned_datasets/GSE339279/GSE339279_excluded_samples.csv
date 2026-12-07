@@ -1,0 +1,22 @@
+Sample_ID,GSM_of_data,Diagnosis_detailed,Diagnosis_group,Exclusion_reason,Label_version
+1056,GSM9892350,Other,Other,diagnosis 'Other' (neither AD nor control),A
+1065,GSM9892358,Other,Other,diagnosis 'Other' (neither AD nor control),A
+1156,GSM9892422,Other,Other,diagnosis 'Other' (neither AD nor control),A
+1216,GSM9892441,Other,Other,diagnosis 'Other' (neither AD nor control),A
+1221,GSM9892446,NA,Missing,diagnosis missing ('NA') on GEO,A
+1033,GSM9892332,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1035,GSM9892334,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1037,GSM9892335,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1039,GSM9892337,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1040,GSM9892338,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1043,GSM9892339,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1044,GSM9892340,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1057,GSM9892351,Other,Other,diagnosis 'Other' (neither AD nor control),B
+1066,GSM9892359,Other,Other,diagnosis 'Other' (neither AD nor control),B
+1079,GSM9892372,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1080,GSM9892373,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1081,GSM9892374,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1083,GSM9892376,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1085,GSM9892378,,Unassigned,within break-point uncertainty of the label shift; no reliable label,B
+1166,GSM9892424,Other,Other,diagnosis 'Other' (neither AD nor control),B
+1218,GSM9892443,Other,Other,diagnosis 'Other' (neither AD nor control),B

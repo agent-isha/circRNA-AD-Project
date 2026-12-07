@@ -1,0 +1,352 @@
+Object_ID,Dataset,Operation,Reason,Original_Value,Final_Value
+1056,GSE339279,exclude sample from version A AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version A (kept in metadata)
+1065,GSE339279,exclude sample from version A AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version A (kept in metadata)
+1156,GSE339279,exclude sample from version A AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version A (kept in metadata)
+1216,GSE339279,exclude sample from version A AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version A (kept in metadata)
+1221,GSE339279,exclude sample from version A AD-vs-Control matrix,diagnosis missing ('NA') on GEO,in matrix,excluded from version A (kept in metadata)
+1033,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1035,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1037,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1039,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1040,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1043,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1044,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1057,GSE339279,exclude sample from version B AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version B (kept in metadata)
+1066,GSE339279,exclude sample from version B AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version B (kept in metadata)
+1079,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1080,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1081,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1083,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1085,GSE339279,exclude sample from version B AD-vs-Control matrix,within break-point uncertainty of the label shift; no reliable label,in matrix,excluded from version B (kept in metadata)
+1166,GSE339279,exclude sample from version B AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version B (kept in metadata)
+1218,GSE339279,exclude sample from version B AD-vs-Control matrix,diagnosis 'Other' (neither AD nor control),in matrix,excluded from version B (kept in metadata)
+1045,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1047,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1049,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1050,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1054,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1056,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Other,AD_VaD
+1057,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Other
+1059,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1063,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1065,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Other,Control
+1066,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,Other
+1067,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1068,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1070,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD_LBD
+1071,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,Control
+1072,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1075,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1076,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1077,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1086,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD_VaD
+1087,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,Control
+1090,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Control
+1091,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1093,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1097,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1098,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1102,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1103,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1105,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1108,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1109,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1112,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1113,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1114,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1116,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1118,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1119,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1121,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1122,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1126,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1128,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1129,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD_LBD
+1130,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1133,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1136,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1138,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Control
+1140,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1141,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1142,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1145,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1147,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1149,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1150,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1156,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Other,AD_LBD
+1165,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1166,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Other
+1168,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,Control
+1174,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1176,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD_VaD
+1183,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1186,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1195,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_VaD,AD
+1204,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1207,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_LBD
+1209,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,AD_VaD
+1210,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1211,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1215,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Control
+1216,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Other,AD_LBD
+1217,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD_LBD,AD
+1218,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",AD,Other
+1219,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD_LBD
+1221,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",NA,Control
+1223,GSE339279,version B label: Diagnosis_detailed,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Control,AD
+1049,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1050,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1051,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1054,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1059,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1061,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1090,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1093,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1107,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1109,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1113,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1119,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1121,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1124,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1129,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1130,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1132,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1138,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1142,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1147,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1174,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1179,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1186,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1204,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1210,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1215,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1220,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1221,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Female,Male
+1223,GSE339279,version B label: Sex,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Male,Female
+1045,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,89
+1047,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,78
+1049,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,70
+1050,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,90+
+1051,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,79
+1054,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",74,83
+1056,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",88,74
+1057,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",78,88
+1058,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",76,78
+1059,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,76
+1061,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",77,90+
+1063,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",72,77
+1065,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",78,90+
+1066,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",82,78
+1068,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",74,82
+1069,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,74
+1070,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",85,90+
+1071,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,85
+1072,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",82,79
+1073,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",71,82
+1075,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",89,79
+1076,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",86,89
+1077,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",77,86
+1078,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,77
+1086,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",85,90+
+1087,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",72,73
+1090,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,85
+1091,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",87,72
+1093,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",85,90+
+1094,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",78,87
+1095,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",81,85
+1097,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",71,78
+1098,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",68,81
+1102,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",73,71
+1103,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",82,68
+1105,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",64,73
+1107,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",87,82
+1108,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,64
+1109,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",82,87
+1112,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",70,82
+1113,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",56,90+
+1114,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,70
+1116,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",88,56
+1118,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,80
+1119,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",87,88
+1121,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",76,79
+1122,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,87
+1124,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,76
+1126,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",71,79
+1127,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,83
+1128,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,71
+1129,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",78,79
+1130,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,90+
+1132,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",86,78
+1133,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,80
+1136,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",75,86
+1138,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,90+
+1139,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,75
+1140,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",77,79
+1141,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",88,90+
+1142,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",54,77
+1145,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,88
+1147,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",84,54
+1149,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",68,80
+1150,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,84
+1152,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",76,68
+1156,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",75,80
+1165,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",84,76
+1166,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",87,75
+1168,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",76,84
+1171,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,87
+1172,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,76
+1174,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",84,80
+1176,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,90+
+1179,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",87,84
+1183,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",86,83
+1186,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",81,87
+1195,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,86
+1204,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,81
+1207,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",65,83
+1209,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",75,80
+1210,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",82,65
+1211,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",79,75
+1215,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",86,82
+1216,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",80,79
+1217,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",72,86
+1218,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",78,80
+1219,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",90+,72
+1220,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",83,78
+1223,GSE339279,version B label: Age,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",74,83
+1045,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.6,4.7
+1047,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.4,7.0
+1049,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.0,4.3
+1050,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.5,7.0
+1051,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.0,3.5
+1052,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.8,4.0
+1054,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.9,5.8
+1056,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.2,5.9
+1057,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.4,4.2
+1058,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.3,5.4
+1059,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.9,5.3
+1061,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.9,5.5
+1063,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.3,4.9
+1065,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.8,3.3
+1066,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.9,5.8
+1067,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.9,4.9
+1068,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.6,3.9
+1069,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.5,3.6
+1070,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",8.5,4.5
+1071,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.5,8.5
+1072,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.8,5.5
+1073,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.0,3.8
+1075,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.0,4.8
+1076,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,5.0
+1077,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.7,4.7
+1078,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.9,5.7
+1086,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.9,3.3
+1087,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",8.1,6.7
+1090,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.2,6.9
+1091,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.8,8.1
+1093,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.6,5.2
+1094,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.3,3.8
+1095,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.7,5.6
+1097,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.4,3.3
+1098,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.1,3.7
+1102,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.2,4.4
+1103,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.9,4.1
+1105,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.2,3.2
+1107,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.0,6.9
+1108,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.5,4.2
+1109,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.3,4.0
+1112,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,6.3
+1113,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.2,4.3
+1114,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.5,4.7
+1116,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.5,4.2
+1118,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.6,4.5
+1119,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,3.5
+1121,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.7,6.6
+1122,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.9,4.7
+1124,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.8,6.7
+1126,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.1,4.9
+1127,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.6,4.8
+1128,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.9,7.1
+1129,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.1,6.6
+1130,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.9,4.9
+1132,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.9,6.1
+1133,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",8.1,5.9
+1136,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,6.9
+1138,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,8.1
+1139,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.5,4.7
+1140,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.4,4.7
+1141,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.2,5.5
+1142,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.4,6.4
+1145,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.3,5.2
+1147,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.0,4.4
+1149,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.1,4.3
+1150,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.2,3.0
+1152,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.9,3.1
+1156,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.6,5.2
+1165,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.6,7.9
+1166,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.0,4.6
+1168,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",8.6,6.6
+1171,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.1,5.0
+1172,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.1,8.6
+1174,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.2,3.1
+1179,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.6,6.2
+1183,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.0,4.1
+1186,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.4,3.6
+1195,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.6,6.0
+1204,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.0,3.4
+1205,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.9,5.6
+1207,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",6.8,3.0
+1209,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.9,3.9
+1210,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.8,6.8
+1211,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.6,7.9
+1215,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",5.1,7.8
+1216,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.0,4.6
+1217,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.5,5.1
+1218,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.9,3.0
+1219,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.0,7.5
+1220,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",3.7,7.9
+1221,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",7.9,7.0
+1223,GSE339279,version B label: RQN,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",4.7,3.7
+1047,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate1-AD
+1049,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate5
+1050,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate1-EH
+1052,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate5
+1058,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate1-EH
+1059,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate4
+1061,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate1-EH
+1076,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate1-EH
+1077,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate5
+1087,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate1-EH
+1094,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-AD,Plate5
+1095,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-AD,Plate1-EH
+1102,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate2-AD
+1105,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-AD,Plate4
+1121,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate2-AD
+1124,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-AD,Plate5
+1138,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate2-AD
+1140,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-AD,Plate4
+1141,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-EH,Plate2-AD
+1142,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-EH,Plate2-AD
+1145,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate2-EH
+1149,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate4
+1152,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-EH,Plate5
+1172,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate2-EH
+1174,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate2-EH
+1176,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate2-EH,Plate4
+1183,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate3,Plate2-EH
+1186,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate4,Plate5
+1204,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate3,Plate4
+1220,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate5,Plate3
+1221,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-AD,Plate3
+1223,GSE339279,version B label: Batch,"two-break shift of GEO characteristics (Stage 4); inferred, not confirmed by submitters",Plate1-EH,Plate5
+1033,GSE339279,version B label: set unassigned,break-point uncertainty,AD,Unassigned
+1035,GSE339279,version B label: set unassigned,break-point uncertainty,AD_LBD,Unassigned
+1037,GSE339279,version B label: set unassigned,break-point uncertainty,AD_VaD,Unassigned
+1039,GSE339279,version B label: set unassigned,break-point uncertainty,AD,Unassigned
+1040,GSE339279,version B label: set unassigned,break-point uncertainty,Control,Unassigned
+1043,GSE339279,version B label: set unassigned,break-point uncertainty,AD,Unassigned
+1044,GSE339279,version B label: set unassigned,break-point uncertainty,AD_VaD,Unassigned
+1079,GSE339279,version B label: set unassigned,break-point uncertainty,AD_LBD,Unassigned
+1080,GSE339279,version B label: set unassigned,break-point uncertainty,AD_LBD,Unassigned
+1081,GSE339279,version B label: set unassigned,break-point uncertainty,AD,Unassigned
+1083,GSE339279,version B label: set unassigned,break-point uncertainty,AD_LBD,Unassigned
+1085,GSE339279,version B label: set unassigned,break-point uncertainty,Control,Unassigned

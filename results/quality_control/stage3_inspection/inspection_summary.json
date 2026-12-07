@@ -1,0 +1,230 @@
+{
+  "run_at": "2026-11-19T00:22:30",
+  "inputs": [
+    "data/raw/GSE339279/GSE339279_series_matrix.txt",
+    "data/raw/GSE339279/GSE339279_totalRiboM_circrnaFPB_128samples.csv"
+  ],
+  "versions": {
+    "python": "3.13.9",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.6",
+    "seaborn": "0.13.2"
+  },
+  "series": {
+    "title": "Characterizing circular and linear non-coding RNA in human aging brains and their association with dementia",
+    "geo_accession": "GSE339279",
+    "platform_id": "GPL24676",
+    "status": "Public on Jul 20 2026"
+  },
+  "processing_described_by_submitter": [
+    "Trimmomatic 0.39 was used to trim adaptors and low-quality reads",
+    "STAR 2.7.10b was used to align trimmed reads to the human reference genome (GRCh38)",
+    "RSEM 1.3.3 with Ensembl v108 annotation was used to calculate transcript-based gene expression",
+    "Circular RNAs were called using circexplorer3/CLEAR 1.0.1",
+    "Assembly: GRCh38",
+    "Supplementary files format and content: csv files include linear RNA TPM and circular RNA FPB values for each Sample"
+  ],
+  "metadata": {
+    "n_geo_samples": 426,
+    "library_types": {
+      "total RNA-Seq": 142,
+      "polyA-enriched RNA-Seq": 142,
+      "polyA-depleted RNA-Seq": 142
+    },
+    "n_unique_donors": 142,
+    "n_duplicate_gsm": 0,
+    "n_duplicate_library_names": 0,
+    "organisms": {
+      "Homo sapiens": 426
+    },
+    "tissues": {
+      "hippocampus": 426
+    },
+    "molecule": {
+      "total RNA": 142,
+      "polyA RNA": 142,
+      "other": 142
+    },
+    "matrix_samples_missing_from_metadata": [],
+    "total_rna_donors_not_in_matrix": [
+      {
+        "library_name": "1004",
+        "geo_accession": "GSM9892309",
+        "ad_status": "AD_LBD"
+      },
+      {
+        "library_name": "1016",
+        "geo_accession": "GSM9892317",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1025",
+        "geo_accession": "GSM9892324",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1027",
+        "geo_accession": "GSM9892326",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1034",
+        "geo_accession": "GSM9892333",
+        "ad_status": "Control"
+      },
+      {
+        "library_name": "1038",
+        "geo_accession": "GSM9892336",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1046",
+        "geo_accession": "GSM9892342",
+        "ad_status": "AD"
+      },
+      {
+        "library_name": "1048",
+        "geo_accession": "GSM9892344",
+        "ad_status": "AD"
+      },
+      {
+        "library_name": "1060",
+        "geo_accession": "GSM9892354",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1064",
+        "geo_accession": "GSM9892357",
+        "ad_status": "Control"
+      },
+      {
+        "library_name": "1074",
+        "geo_accession": "GSM9892367",
+        "ad_status": "AD_LBD"
+      },
+      {
+        "library_name": "1082",
+        "geo_accession": "GSM9892375",
+        "ad_status": "Control"
+      },
+      {
+        "library_name": "1084",
+        "geo_accession": "GSM9892377",
+        "ad_status": "AD_VaD"
+      },
+      {
+        "library_name": "1111",
+        "geo_accession": "GSM9892394",
+        "ad_status": "AD_LBD"
+      }
+    ],
+    "group_counts_in_matrix": {
+      "AD": 44,
+      "AD_VaD": 36,
+      "AD_LBD": 29,
+      "Control": 14,
+      "Other": 4,
+      "NA": 1
+    }
+  },
+  "expression": {
+    "n_features": 5296,
+    "n_samples": 128,
+    "dtypes": [
+      "float64"
+    ],
+    "n_missing_values": 0,
+    "n_negative_values": 0,
+    "n_duplicate_feature_ids": 0,
+    "n_duplicate_sample_ids": 0,
+    "n_identical_duplicate_rows": 0,
+    "n_identical_duplicate_columns": 0,
+    "zero_fraction_overall": 0.425,
+    "n_features_all_zero": 0,
+    "n_samples_all_zero": 0,
+    "fraction_integer_values": 0.425,
+    "min": 0.0,
+    "max": 95.9126700038,
+    "nonzero_quantiles": {
+      "0.01": 0.0816,
+      "0.25": 0.1952,
+      "0.5": 0.3843,
+      "0.75": 0.7973,
+      "0.99": 8.4604
+    }
+  },
+  "feature_ids": {
+    "n_ids": 5296,
+    "n_invalid_format": 61,
+    "invalid_examples": [
+      "chr1:243270091-243426558:+:NM_001350249_2",
+      "chr1:243415701-243426558:+:NM_001350246_2",
+      "chr1_KI270763v1_alt:176391-237429:-:ENST00000621831.4",
+      "chr1_KI270763v1_alt:282199-438666:+:NM_001350249",
+      "chr1_KI270763v1_alt:427809-438666:+:NM_001350246",
+      "chr1_KI270763v1_alt:557617-585156:-:ENST00000613395.4",
+      "chr1_KI270763v1_alt:625778-855380:-:ENST00000619536.4",
+      "chr11_KI270832v1_alt:111166-111756:+:NM_001286581_2",
+      "chr14_KI270847v1_alt:408419-410719:-:ENST00000613725.4",
+      "chr14_KI270847v1_alt:582232-611848:+:NM_020818_2"
+    ],
+    "n_start_not_less_than_end": 0,
+    "n_unique_bsj": 5235,
+    "n_bsj_with_multiple_ids": 0,
+    "n_unique_transcripts": 4230,
+    "transcript_id_source": {
+      "ENST": 3649,
+      "NM_": 1438,
+      "NR_": 148
+    },
+    "chromosomes": {
+      "chr1": 511,
+      "chr2": 474,
+      "chr3": 361,
+      "chr7": 318,
+      "chr12": 291,
+      "chr5": 273,
+      "chr10": 265,
+      "chr6": 259,
+      "chr4": 248,
+      "chr11": 243,
+      "chr8": 234,
+      "chr15": 216,
+      "chr9": 216,
+      "chr17": 215,
+      "chr14": 194,
+      "chr16": 171,
+      "chr19": 139,
+      "chr13": 126,
+      "chr18": 119,
+      "chrX": 117,
+      "chr20": 109,
+      "chr22": 76,
+      "chr21": 45,
+      "chrY": 15
+    },
+    "span_quantiles_bp": {
+      "0": 106,
+      "0.5": 10106,
+      "0.99": 130274,
+      "1": 562905
+    }
+  },
+  "feature_detection": {
+    "min_samples_detected": 33,
+    "detected_in_0_samples": 0,
+    "detected_in_<10%": 0,
+    "detected_in_10-50%": 2475,
+    "detected_in_50-90%": 2010,
+    "detected_in_>=90%": 811
+  },
+  "count_recovery": {
+    "samples_all_values_integer_multiples": 128,
+    "min_fraction_integer_multiples": 1.0,
+    "implied_mapped_bases_billions_range": [
+      4.74,
+      17.65
+    ]
+  }
+}
